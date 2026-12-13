@@ -1,11 +1,12 @@
 # KBS · 开源知识库
 
-个人技术知识库站点，两个板块。**默认首页是 AI 每日观察**。
+个人技术知识库站点，三个板块。**默认首页是 AI 每日观察**。
 
 | 页面 | 内容 | 数据来源 |
 |---|---|---|
-| `index.html` | **AI 项目每日观察**（默认首页），8 个方向，每 2 小时自动刷新 | GitHub Actions 定时抓取 |
-| `repos.html` | 28 个 Java 学习与面试开源仓库的**合规索引** | 本地 `lesson-solution` 目录 + GitHub API |
+| `index.html` | **AI 项目每日观察**（默认首页），全站 Trending + 主题检索，每 2 小时刷新 | GitHub Actions 定时抓取 |
+| `trend.html` | **全站 Trending 持续跟踪**：上榜轮数、累计热度、峰值日增 | append-only 日志 `data/trend-log.jsonl` |
+| `repos.html` | 第三方开源仓库的**合规索引**：只记录仓库名、作者、许可证、体量与主题，正文一律跳转原文 | 本地仓库元数据 + GitHub API |
 | `ai.html` | 兼容旧链接的跳转页，指向 `index.html` | — |
 
 整个站点的原则只有一条：**只记录元数据与链接，不托管任何第三方正文。**
@@ -40,14 +41,23 @@
 ```
 每 2 小时整点（UTC 00:00 / 02:00 / 04:00 …，北京时间 08:00 / 10:00 / 12:00 …）
   → python scripts/fetch_ai.py
-      · 按「8 个分类 × 若干 topic」矩阵调 GitHub Search API
-      · 筛选条件：star ≥ 800 且近 60 天有推送（排除停更仓库）
+      两路发现，合并去重：
+      ① GitHub Trending 全站日榜 + Python/TypeScript/JavaScript/Go/Rust 日榜
+         → 用 AI 关键词过滤（中英文），保留 GitHub 官方的「今日新增 star」
+         → 能捕获 stablyai/orca（单日 +19,818）这类 Search API 抓不到的黑马
+      ② GitHub Search API 按「8 分类 × topic」矩阵检索
+         → star ≥ 800 且近 60 天有推送，覆盖长尾稳定项目
       · 与上一轮快照比对，算 star 增量、标记 NEW
-      · 写 data/ai-daily.json 与 data/ai-daily.js
-      · 归档到 data/ai-history/YYYY-MM-DD.json，同一天保留最后一轮，共留 14 天
+      · 写 data/ai-daily.json / .js（主榜单）
+      · 归档 data/ai-history/YYYY-MM-DD_HHMM.json，每轮独立文件，共留 14 天
+      · Trending 项目逐条 append 到 data/trend-log.jsonl（时间序列，不覆盖）
+  → python scripts/trend_stats.py
+      · 汇总日志 → data/trend-stats.json / .js（持续跟踪榜）
   → git commit + push
   → pages.yml 监听到 push，自动重新发布
 ```
+
+**为什么不用 RSS**：实测 `trending.atom` 返回 406、`topics/llm.atom` 302 跳走；`releases.atom` / `commits/*.atom` 只对**已知仓库**有效。RSS 是变更通知，不是发现机制——做全站跟踪必须先知道要订阅谁，而 Trending + Search 才是发现入口。
 
 8 个分类按优先级归属，一个项目只进一类：
 
@@ -70,15 +80,19 @@ git -c core.sshCommand="ssh -i ~/.ssh/kbs_deploy_key" push -u origin main
 ```
 kbs/
 ├── index.html                  # AI 每日观察（默认首页）
+├── trend.html                  # 全站 Trending 持续跟踪
 ├── repos.html                  # 开源索引页
 ├── ai.html                     # 旧链接跳转页
 ├── data/
-│   ├── catalog.json / .js      # 28 个仓库的元数据
+│   ├── catalog.json / .js      # 第三方仓库元数据
 │   ├── ai-daily.json / .js     # 最新一轮 AI 榜单
-│   └── ai-history/             # 近 14 天历史快照
+│   ├── trend-log.jsonl         # append-only Trending 时间序列（持续跟踪源）
+│   ├── trend-stats.json / .js  # 日志汇总：上榜轮数 / 累计热度 / 峰值
+│   └── ai-history/             # 近 14 天历史快照（每轮独立文件）
 ├── scripts/
 │   ├── sync.py                 # 重算本地仓库体量 + 刷新 star
-│   └── fetch_ai.py             # 抓取 AI 项目（每 2 小时调用）
+│   ├── fetch_ai.py             # 抓取 AI 项目（每 2 小时调用）
+│   └── trend_stats.py          # 汇总 trend-log，生成持续跟踪榜
 ├── .github/workflows/
 │   ├── pages.yml               # push 即发布
 │   └── daily-ai.yml            # 每 2 小时抓取

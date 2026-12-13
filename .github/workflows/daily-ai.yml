@@ -29,11 +29,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/fetch_ai.py
 
+      - name: Build persistence tracking board
+        run: python scripts/trend_stats.py
+
       - name: Commit snapshot
         run: |
           git config user.name  "kbs-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/ai-daily.json data/ai-daily.js data/ai-history/
+          git add data/ai-daily.json data/ai-daily.js data/trend-log.jsonl data/trend-stats.json data/trend-stats.js data/ai-history/
           if git diff --cached --quiet; then
             echo "本轮数据无变化，跳过提交"
           else
