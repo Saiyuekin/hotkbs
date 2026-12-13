@@ -1,0 +1,42 @@
+name: Daily AI board
+
+on:
+  schedule:
+    # 每天 UTC 01:00 = 北京时间 09:00
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-ai
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch AI repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/fetch_ai.py
+
+      - name: Commit snapshot
+        run: |
+          git config user.name  "kbs-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/ai-daily.json data/ai-daily.js data/ai-history/
+          if git diff --cached --quiet; then
+            echo "今日数据无变化，跳过提交"
+          else
+            git commit -m "chore(ai): daily snapshot $(date -u +%Y-%m-%d)"
+            git push
+            echo "已提交，Pages 将自动重新发布"
+          fi
