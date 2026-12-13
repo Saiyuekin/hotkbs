@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""每日抓取 GitHub 上的 AI 相关项目，生成 data/ai-daily.json。
+"""每 2 小时抓取 GitHub 上的 AI 相关项目，生成 data/ai-daily.json。
 
-由 .github/workflows/daily-ai.yml 每天定时调用，也可本地手动跑：
+由 .github/workflows/daily-ai.yml 每 2 小时定时调用，也可本地手动跑：
     GITHUB_TOKEN=xxx python scripts/fetch_ai.py
     python scripts/fetch_ai.py --offline-check    # 只校验输出结构，不联网
 
 设计要点：
   * 用 GitHub Search API 按「主题 × 关键词」矩阵取候选，而不是单一 trending（无官方接口）
-  * 与昨日快照比对，算出 star 增量与「今日新增」
+  * 与上一轮快照比对，算出 star 增量与「本轮新增」
   * 保留最近 14 天归档，供页面画趋势
 """
 from __future__ import annotations
@@ -92,7 +92,7 @@ def main():
     prev_items = {i["full"]: i for i in prev.get("items", [])}
 
     if args.offline_check:
-        print(f"离线校验：昨日快照 {len(prev_items)} 条，分类 {len(CATEGORIES)} 组，输出路径 {DAILY}")
+        print(f"离线校验：上一轮快照 {len(prev_items)} 条，分类 {len(CATEGORIES)} 组，输出路径 {DAILY}")
         return
 
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
@@ -134,7 +134,7 @@ def main():
             }
         time.sleep(2.2)  # Search API 认证后 30 次/分钟
 
-    # 增量与去重标记。首次运行没有昨日快照，此时全部算「基线」，不虚报新增。
+    # 增量与去重标记。首次运行没有上一轮快照，此时全部算「基线」，不虚报新增。
     is_baseline = not prev_items
     for full, it in picked.items():
         old = prev_items.get(full)
@@ -190,7 +190,7 @@ def main():
         except ValueError:
             pass
 
-    print(f"完成：扫描 {scanned} 条命中去重后保留 {len(items)} 个，今日新增 {payload['stats']['newToday']} 个")
+    print(f"完成：扫描 {scanned} 条命中去重后保留 {len(items)} 个，本轮新增 {payload['stats']['newToday']} 个")
     for cat, n in sorted(by_cat.items(), key=lambda x: -x[1]):
         print(f"  {cat:<18} {n}")
 

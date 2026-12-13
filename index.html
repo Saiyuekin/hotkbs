@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI 项目每日观察 · KBS</title>
-<meta name="description" content="每天自动抓取 GitHub 上活跃的 AI 开源项目，按分类整理，并对比昨日快照计算 star 增量。">
+<meta name="description" content="每 2 小时自动抓取 GitHub 上活跃的 AI 开源项目，按分类整理，并对比上一轮快照计算 star 增量。">
 <style>
 :root{
   --bg:#f6f7f9; --panel:#ffffff; --panel2:#fbfcfd; --border:#e4e7ec; --border2:#eef0f3;
@@ -131,7 +131,7 @@ footer code{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
 <header>
   <div class="eyebrow">Daily board · auto-updated by GitHub Actions</div>
   <h1>AI 项目 <em>每日观察</em></h1>
-  <p class="lede">每天自动检索 GitHub 上<strong>仍在活跃推送</strong>的 AI 开源项目，按 <strong>8 个方向</strong>归类，并与昨日快照比对算出 <strong>star 增量</strong>。榜单只记录元数据与链接，正文仍在各自仓库。</p>
+  <p class="lede">每 2 小时自动检索 GitHub 上<strong>仍在活跃推送</strong>的 AI 开源项目，按 <strong>8 个方向</strong>归类，并与上一轮快照比对算出 <strong>star 增量</strong>。榜单只记录元数据与链接，正文仍在各自仓库。</p>
   <div class="stamp" id="stamp"><span class="pulse"></span>正在读取最新快照…</div>
   <div class="stats" id="stats"></div>
 </header>
@@ -141,7 +141,7 @@ footer code{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
     <span class="lbl">排序</span>
     <select id="sort">
       <option value="stars">按 Star 总数</option>
-      <option value="delta">按今日增量</option>
+      <option value="delta">按本轮增量</option>
       <option value="name">按名称</option>
     </select>
     <select id="sortdir">
@@ -151,7 +151,7 @@ footer code{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
     <span class="lbl" style="margin-left:8px">显示</span>
     <select id="filter">
       <option value="all">全部分类</option>
-      <option value="new">仅今日新增</option>
+      <option value="new">仅本轮新增</option>
       <option value="rising">仅增量 > 0</option>
     </select>
   </div>
@@ -165,8 +165,8 @@ footer code{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
   <ul>
     <li>检索条件：命中 AI 相关 topic，star 数 ≥ 800，且近 60 天内有推送——排除停更仓库，避免"死项目"占榜。</li>
     <li>分类按「Agent 与工作流 → 模型与推理 → RAG → 多模态 → 编程助手 → MCP → 训练微调 → 应用产品」顺序优先归属，一个项目只进一个分类。</li>
-    <li>增量 = 今日 star 数 − 昨日快照 star 数。<code>NEW</code> 表示该项目首次进入榜单，不计增量。</li>
-    <li>数据由 <code>.github/workflows/daily-ai.yml</code> 每日 09:00（北京时间）自动刷新并重新发布，无需人工干预。</li>
+    <li>增量 = 本轮 star 数 − 上一轮快照 star 数。<code>NEW</code> 表示该项目首次进入榜单，不计增量。</li>
+    <li>数据由 <code>.github/workflows/daily-ai.yml</code> 每 2 小时自动刷新并重新发布（北京时间偶数整点 08:00 / 10:00 / 12:00 …），无需人工干预。</li>
     <li>本页不含任何第三方正文，仅展示公开元数据与指向原仓库的链接。</li>
   </ul>
 </footer>
@@ -185,7 +185,7 @@ footer code{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
   /* ---- stamp & stats ---- */
   if(DB.date){
     const g = (DB.generatedAt||'').replace('T',' ').replace('Z',' UTC');
-    const mode = DB.baseline ? '基线快照 · 明日起统计增量' : '较昨日快照';
+    const mode = DB.baseline ? '基线快照 · 下轮起统计增量' : '较上轮快照';
     $('#stamp').innerHTML = `<span class="pulse"></span>${esc(DB.date)} · ${esc(mode)} · 共 ${items.length} 个项目 · 生成于 ${esc(g)}`;
   } else {
     $('#stamp').innerHTML = '<span class="pulse"></span>尚无快照，等待首次自动抓取';
@@ -195,7 +195,7 @@ footer code{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
   const cats = (DB.criteria && DB.criteria.categories) || [];
   $('#stats').innerHTML = [
     {n: items.length, k:'当前收录', s:'个'},
-    {n: s.newToday ?? 0, k:(DB.baseline?'新增（基线日）':'今日新增'), s:'个'},
+    {n: s.newToday ?? 0, k:(DB.baseline?'新增（基线轮）':'本轮新增'), s:'个'},
     {n: (s.scanned ?? 0).toLocaleString('en-US'), k:'本次扫描命中', s:'条'},
     {n: Object.keys(s.byCategory||{}).length, k:'覆盖方向', s:'类'}
   ].map(x=>`<div class="stat"><div class="n">${x.n}<small>${x.s}</small></div><div class="k">${x.k}</div></div>`).join('');
