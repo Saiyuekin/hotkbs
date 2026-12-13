@@ -1,15 +1,17 @@
-# KBS · 开源知识库索引
+# KBS · 开源知识库
 
-个人技术知识库站点，两个板块：
+个人技术知识库站点，两个板块。**默认首页是 AI 每日观察**。
 
 | 页面 | 内容 | 数据来源 |
 |---|---|---|
-| `index.html` | 28 个 Java 学习与面试开源仓库的**合规索引** | 本地 `lesson-solution` 目录 + GitHub API |
-| `ai.html` | **AI 项目每日观察**，8 个方向，每日自动刷新 | GitHub Actions 定时抓取 |
+| `index.html` | **AI 项目每日观察**（默认首页），8 个方向，每日自动刷新 | GitHub Actions 定时抓取 |
+| `repos.html` | 28 个 Java 学习与面试开源仓库的**合规索引** | 本地 `lesson-solution` 目录 + GitHub API |
+| `ai.html` | 兼容旧链接的跳转页，指向 `index.html` | — |
 
 整个站点的原则只有一条：**只记录元数据与链接，不托管任何第三方正文。**
 
-线上地址：`https://<你的账号>.github.io/kbs/`
+仓库：`https://github.com/Saiyuekin/hotkbs`
+线上地址：`https://saiyuekin.github.io/hotkbs/`
 
 ---
 
@@ -57,10 +59,8 @@
 
 ```bash
 cd kbs
-git init -b main
-git add . && git commit -m "init: KBS knowledge base"
-git remote add origin https://github.com/<你的账号>/kbs.git
-git push -u origin main
+git remote add origin git@github.com:Saiyuekin/hotkbs.git
+git -c core.sshCommand="ssh -i ~/.ssh/kbs_deploy_key" push -u origin main
 ```
 
 然后到仓库 **Settings → Pages → Source** 选 **GitHub Actions**。之后每次 push（含每日抓取）都会自动重新发布，无需人工干预。
@@ -69,8 +69,9 @@ git push -u origin main
 
 ```
 kbs/
-├── index.html                  # 开源索引页
-├── ai.html                     # AI 每日观察页
+├── index.html                  # AI 每日观察（默认首页）
+├── repos.html                  # 开源索引页
+├── ai.html                     # 旧链接跳转页
 ├── data/
 │   ├── catalog.json / .js      # 28 个仓库的元数据
 │   ├── ai-daily.json / .js     # 当日 AI 榜单
