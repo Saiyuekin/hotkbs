@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 项目每日观察 · KBS</title>
-<meta name="description" content="每 2 小时自动抓取 GitHub 上活跃的 AI 开源项目，按分类整理，并对比上一轮快照计算 star 增量。">
+<title>持续跟踪 · KBS 知识库</title>
+<meta name="description" content="GitHub 全站 Trending AI 项目的持续跟踪榜：上榜轮数、累计热度、峰值日增。">
 <style>
 :root{
   --bg:#f6f7f9; --panel:#ffffff; --panel2:#fbfcfd; --border:#e4e7ec; --border2:#eef0f3;
@@ -122,18 +122,18 @@ footer code{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
 <nav class="site-nav">
   <div class="in">
     <a class="brand" href="index.html">KBS<span>知识库</span></a>
-    <a class="lnk on" href="index.html">AI 每日观察</a>
-    <a class="lnk" href="trend.html">持续跟踪</a>
-    <a class="lnk" href="repos.html">开源索引</a>
+    <a class="lnk on" href="index.html">持续跟踪</a>
+    <a class="lnk" href="daily.html">每日观察</a>
+    <a class="lnk" href="repos.html">资料索引</a>
   </div>
 </nav>
 
 <div class="wrap">
 
 <header>
-  <div class="eyebrow">GitHub-wide discovery · auto-updated by GitHub Actions</div>
-  <h1>AI 项目 <em>每日观察</em></h1>
-  <p class="lede">每 2 小时从 <strong>GitHub 全站 Trending</strong>（日榜 + 五种主力语言榜）与 <strong>AI 主题检索</strong>两路发现项目，按 <strong>8 个方向</strong>归类。Trending 项目显示 GitHub 官方的<strong>今日新增 star</strong>，能捕获刚爆发的黑马。榜单只记录元数据与链接，正文仍在各自仓库。</p>
+  <div class="eyebrow">Persistence tracking · append-only log</div>
+  <h1>全站 Trending <em>持续跟踪</em></h1>
+  <p class="lede">把每轮从 <strong>GitHub 全站 Trending</strong> 捕获的 AI 项目，以 append-only 日志逐条留存，统计<strong>上榜轮数</strong>、<strong>累计热度</strong>与<strong>峰值日增</strong>。这里看的不是某一刻的快照，而是谁在持续被关注。只记录元数据与链接，正文仍在各自仓库。</p>
   <div class="stamp" id="stamp"><span class="pulse"></span>正在读取最新快照…</div>
   <div class="stats" id="stats"></div>
 </header>
@@ -142,8 +142,10 @@ footer code{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
   <div class="tb-row">
     <span class="lbl">排序</span>
     <select id="sort">
+      <option value="appearances">按上榜轮数</option>
+      <option value="total">按累计热度</option>
+      <option value="peak">按峰值日增</option>
       <option value="stars">按 Star 总数</option>
-      <option value="delta">按本轮增量</option>
       <option value="name">按名称</option>
     </select>
     <select id="sortdir">
@@ -153,9 +155,7 @@ footer code{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
     <span class="lbl" style="margin-left:8px">显示</span>
     <select id="filter">
       <option value="all">全部分类</option>
-      <option value="new">仅本轮新增</option>
-      <option value="rising">仅增量 > 0</option>
-      <option value="trending">仅全站 Trending</option>
+      <option value="repeat">仅多次上榜（≥2 轮）</option>
     </select>
   </div>
   <div class="chips" id="chips"></div>
@@ -164,11 +164,11 @@ footer code{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
 <main id="board"><div class="loading">加载中…</div></main>
 
 <footer>
-  <h3>抓取口径</h3>
+  <h3>持续跟踪口径</h3>
   <ul>
-    <li>两路发现：① GitHub Trending 全站日榜 + Python/TypeScript/JavaScript/Go/Rust 日榜，用 AI 关键词过滤（中文亦支持）；② Search API 按 AI topic 检索，要求 star ≥ 800 且近 60 天有推送。两路合并去重。</li>
-    <li>分类按「Agent 与工作流 → 模型与推理 → RAG → 多模态 → 编程助手 → MCP → 训练微调 → 应用产品」顺序优先归属，一个项目只进一个分类。</li>
-    <li>Trending 项目的增量 = GitHub 官方给出的<strong>今日新增 star</strong>；其余项目 = 本轮 star − 上一轮快照 star。<code>NEW</code> 表示首次进入榜单，不计增量。项目卡片标注 <code>TRENDING</code> 来源。</li>
+    <li>数据源：GitHub Trending 全站日榜 + Python/TypeScript/JavaScript/Go/Rust 日榜，用 AI 关键词过滤（中英文）。每轮把命中项目逐条 append 到 <code>data/trend-log.jsonl</code>，不覆盖历史。</li>
+    <li>上榜轮数 = 该项目出现在 Trending 榜单的次数；累计热度 = 各轮「今日新增 star」之和；峰值日增 = 单轮最高新增。三者共同区分「持续走强」与「一日游」。</li>
+    <li>数据每 2 小时自动刷新一次（北京时间偶数整点），由 <code>scripts/trend_stats.py</code> 汇总日志生成榜单。刚上线时只有 1 轮记录，随运行天数增加会逐渐显现趋势。</li>
     <li>数据由 <code>.github/workflows/daily-ai.yml</code> 每 2 小时自动刷新并重新发布（北京时间偶数整点 08:00 / 10:00 / 12:00 …），无需人工干预。</li>
     <li>本页不含任何第三方正文，仅展示公开元数据与指向原仓库的链接。</li>
   </ul>
@@ -176,37 +176,30 @@ footer code{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
 
 </div>
 
-<script src="data/ai-daily.js"></script>
+<script src="data/trend-stats.js"></script>
 <script>
 (function(){
-  const DB = window.AI_DAILY || {items:[]};
+  const DB = window.TREND_STATS || {items:[]};
   const items = DB.items || [];
   const $ = s => document.querySelector(s);
   const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const fmt = n => n==null ? '—' : n.toLocaleString('en-US');
 
   /* ---- stamp & stats ---- */
-  if(DB.date){
-    const g = (DB.generatedAt||'').replace('T',' ').replace('Z',' UTC');
-    const mode = DB.baseline ? '基线快照 · 下轮起统计增量' : '较上轮快照';
-    $('#stamp').innerHTML = `<span class="pulse"></span>${esc(DB.date)} · ${esc(mode)} · 共 ${items.length} 个项目 · 生成于 ${esc(g)}`;
-  } else {
-    $('#stamp').innerHTML = '<span class="pulse"></span>尚无快照，等待首次自动抓取';
-  }
+  const g = (DB.generatedAt||'').replace('T',' ').replace('Z',' UTC');
+  $('#stamp').innerHTML = `<span class="pulse"></span>${DB.rounds||0} 轮记录 · ${DB.trackedProjects||0} 个被跟踪项目 · 更新于 ${esc(g)}`;
 
-  const s = DB.stats || {};
-  const cats = (DB.criteria && DB.criteria.categories) || [];
   $('#stats').innerHTML = [
-    {n: items.length, k:'当前收录', s:'个'},
-    {n: s.newToday ?? 0, k:(DB.baseline?'新增（基线轮）':'本轮新增'), s:'个'},
-    {n: (s.scanned ?? 0).toLocaleString('en-US'), k:'本次扫描命中', s:'条'},
-    {n: Object.keys(s.byCategory||{}).length, k:'覆盖方向', s:'类'}
+    {n: DB.trackedProjects||0, k:'累计跟踪项目', s:'个'},
+    {n: DB.rounds||0, k:'Trending 轮次', s:'轮'},
+    {n: items.length, k:'当前展示', s:'个'},
+    {n: items.filter(i=>i.appearances>=2).length, k:'多次上榜', s:'个'}
   ].map(x=>`<div class="stat"><div class="n">${x.n}<small>${x.s}</small></div><div class="k">${x.k}</div></div>`).join('');
 
   /* ---- chips ---- */
   const counts = {};
   items.forEach(i=>counts[i.category]=(counts[i.category]||0)+1);
-  const order = cats.filter(c=>counts[c]);
+  const order = Object.keys(counts).sort((a,b)=>counts[b]-counts[a]);
   let activeCat = null;
   $('#chips').innerHTML =
     `<button class="chip" data-cat="" aria-pressed="true">全部方向<span class="c">${items.length}</span></button>` +
@@ -226,17 +219,17 @@ footer code{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
 
     let list = items.filter(it=>{
       if(activeCat && it.category!==activeCat) return false;
-      if(filt==='new' && !it.isNew) return false;
-      if(filt==='rising' && !(it.delta>0)) return false;
-      if(filt==='trending' && !(it.source==='trending' || it.source==='both')) return false;
+      if(filt==='repeat' && !(it.appearances>=2)) return false;
       return true;
     });
 
     const cmp = {
-      stars:(a,b)=>(a.stars-b.stars),
-      delta:(a,b)=>((a.delta||0)-(b.delta||0)),
+      appearances:(a,b)=>(a.appearances||0)-(b.appearances||0),
+      total:(a,b)=>(a.totalTodayStars||0)-(b.totalTodayStars||0),
+      peak:(a,b)=>(a.peakTodayStars||0)-(b.peakTodayStars||0),
+      stars:(a,b)=>(a.latestStars||0)-(b.latestStars||0),
       name:(a,b)=>a.full.localeCompare(b.full)
-    }[sort];
+    }[sort] || (()=>0);
     list = list.slice().sort((a,b)=>cmp(a,b)*dir);
 
     if(!list.length){
@@ -244,7 +237,6 @@ footer code{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
       return;
     }
 
-    // 分组：选全部时按分类分段，选了具体分类则单段
     const groups = {};
     list.forEach(it=>{ (groups[it.category] ||= []).push(it); });
     const keys = activeCat ? [activeCat] : order.filter(c=>groups[c]);
@@ -253,24 +245,21 @@ footer code{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
     $('#board').innerHTML = keys.map(cat=>{
       const rows = groups[cat].map(it=>{
         rank++;
-        const d = it.delta || 0;
-        const dcls = it.isNew ? 'zero' : (d>0?'up':(d<0?'down':'zero'));
-        const dtxt = it.isNew ? 'NEW' : (d>0?`+${fmt(d)}`:(d<0?fmt(d):'—'));
+        const seen = it.firstSeen ? it.firstSeen.slice(5,16).replace('T',' ') : '—';
         return `<div class="row">
           <div class="rk">${String(rank).padStart(2,'0')}</div>
           <div class="main">
             <div class="nm">
               <a href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">${esc(it.name)}</a>
               <span class="own">${esc(it.owner)}</span>
-              ${(it.source==='trending'||it.source==='both')?'<span class="badge trend">trending</span>':''}
-              ${it.isNew?'<span class="badge">new</span>':''}
+              ${it.appearances>=2?'<span class="badge trend">x'+it.appearances+' 轮</span>':''}
             </div>
-            <div class="ds">${esc(it.desc) || '<i style="color:var(--faint)">（无简介）</i>'}</div>
-            <div class="tp">${(it.topics||[]).slice(0,6).map(t=>`<span>${esc(t)}</span>`).join('')}</div>
+            <div class="ds">首次上榜 ${esc(seen)} · 涉及榜单 ${esc((it.scopes||[]).join(' / ')||'—')}</div>
+            <div class="tp">${(it.scopes||[]).slice(0,4).map(t=>`<span>${esc(t)}</span>`).join('')}<span>峰值 +${fmt(it.peakTodayStars)}</span></div>
           </div>
           <div class="rt">
-            <div class="st"><i>★</i>${fmt(it.stars)}</div>
-            <div class="dl ${dcls}">${dtxt}</div>
+            <div class="st"><i>★</i>${fmt(it.latestStars)}</div>
+            <div class="dl up">+${fmt(it.totalTodayStars)} 累计</div>
           </div>
         </div>`;
       }).join('');
@@ -281,12 +270,12 @@ footer code{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
     }).join('');
   }
 
-  ['#sort','#sortdir','#filter'].forEach(s=>{
-    $(s).addEventListener('change', render);
+  ['#sort','#sortdir','#filter'].forEach(x=>{
+    $(x).addEventListener('change', render);
   });
 
   if(!items.length){
-    $('#board').innerHTML = '<div class="empty">暂无数据。首次自动抓取完成后，本页会自动填充。</div>';
+    $('#board').innerHTML = '<div class="empty">暂无跟踪记录。运行数轮后，这里会显现持续上榜的项目。</div>';
     return;
   }
   render();

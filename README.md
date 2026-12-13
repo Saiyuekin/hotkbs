@@ -1,13 +1,13 @@
 # KBS · 开源知识库
 
-个人技术知识库站点，三个板块。**默认首页是 AI 每日观察**。
+个人技术知识库站点，三个板块。**默认首页是持续跟踪**，导航顺序：持续跟踪 → 每日观察 → 资料索引。
 
 | 页面 | 内容 | 数据来源 |
 |---|---|---|
-| `index.html` | **AI 项目每日观察**（默认首页），全站 Trending + 主题检索，每 2 小时刷新 | GitHub Actions 定时抓取 |
-| `trend.html` | **全站 Trending 持续跟踪**：上榜轮数、累计热度、峰值日增 | append-only 日志 `data/trend-log.jsonl` |
-| `repos.html` | 第三方开源仓库的**合规索引**：只记录仓库名、作者、许可证、体量与主题，正文一律跳转原文 | 本地仓库元数据 + GitHub API |
-| `ai.html` | 兼容旧链接的跳转页，指向 `index.html` | — |
+| `index.html` | **持续跟踪**（默认首页）：全站 Trending 的上榜轮数、累计热度、峰值日增 | append-only 日志 `data/trend-log.jsonl` |
+| `daily.html` | **每日观察**：全站 Trending + 主题检索，每 2 小时刷新 | GitHub Actions 定时抓取 |
+| `repos.html` | **资料索引**：第三方开源仓库的合规索引，只记录仓库名、作者、许可证、体量与主题，正文一律跳转原文 | 本地仓库元数据 + GitHub API |
+| `trend.html` / `ai.html` | 兼容旧链接的跳转页，分别指向 `index.html` / `daily.html` | — |
 
 整个站点的原则只有一条：**只记录元数据与链接，不托管任何第三方正文。**
 
@@ -79,10 +79,10 @@ git -c core.sshCommand="ssh -i ~/.ssh/kbs_deploy_key" push -u origin main
 
 ```
 kbs/
-├── index.html                  # AI 每日观察（默认首页）
-├── trend.html                  # 全站 Trending 持续跟踪
-├── repos.html                  # 开源索引页
-├── ai.html                     # 旧链接跳转页
+├── index.html                  # 持续跟踪（默认首页）
+├── daily.html                  # 每日观察页
+├── repos.html                  # 资料索引页
+├── trend.html / ai.html        # 旧链接跳转页
 ├── data/
 │   ├── catalog.json / .js      # 第三方仓库元数据
 │   ├── ai-daily.json / .js     # 最新一轮 AI 榜单
