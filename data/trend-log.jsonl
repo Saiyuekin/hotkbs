@@ -203,3 +203,28 @@
 {"ts": "2026-12-16T04:35:42Z", "full": "google/ax", "stars": 15346, "todayStars": 18, "scope": "Go", "rank": 12, "category": "Agent 与工作流"}
 {"ts": "2026-12-16T04:35:42Z", "full": "rasonyang/ai-native-callcenter", "stars": 982, "todayStars": 18, "scope": "Go", "rank": 17, "category": "模型与推理"}
 {"ts": "2026-12-16T04:35:42Z", "full": "milvus-io/milvus", "stars": 46885, "todayStars": 9, "scope": "Go", "rank": 20, "category": "RAG 与向量检索"}
+{"ts": "2026-12-16T16:25:39Z", "full": "BitterSecurity/Decepticon", "stars": 17440, "todayStars": 2615, "scope": "全站", "rank": 6, "category": "Agent 与工作流"}
+{"ts": "2026-12-16T16:25:39Z", "full": "heygen-com/hyperframes", "stars": 108130, "todayStars": 2126, "scope": "全站", "rank": 3, "category": "多模态生成"}
+{"ts": "2026-12-16T16:25:39Z", "full": "mattpocock/skills", "stars": 349272, "todayStars": 1313, "scope": "全站", "rank": 5, "category": "Agent 与工作流"}
+{"ts": "2026-12-16T16:25:39Z", "full": "BaaRai/ARTEX", "stars": 43686, "todayStars": 1212, "scope": "Go", "rank": 6, "category": "RAG 与向量检索"}
+{"ts": "2026-12-16T16:25:39Z", "full": "shanraisshan/claude-code-best-practice", "stars": 70925, "todayStars": 899, "scope": "全站", "rank": 4, "category": "编程助手"}
+{"ts": "2026-12-16T16:25:39Z", "full": "mksglu/context-mode", "stars": 41673, "todayStars": 794, "scope": "JavaScript", "rank": 2, "category": "编程助手"}
+{"ts": "2026-12-16T16:25:39Z", "full": "openai/plugins", "stars": 9727, "todayStars": 621, "scope": "全站", "rank": 1, "category": "应用与产品"}
+{"ts": "2026-12-16T16:25:39Z", "full": "Zaneris/passenger", "stars": 1768, "todayStars": 521, "scope": "全站", "rank": 7, "category": "MCP 与工具协议"}
+{"ts": "2026-12-16T16:25:39Z", "full": "yetone/magpie", "stars": 49476, "todayStars": 404, "scope": "Go", "rank": 19, "category": "编程助手"}
+{"ts": "2026-12-16T16:25:39Z", "full": "addyosmani/agent-skills", "stars": 125240, "todayStars": 348, "scope": "JavaScript", "rank": 3, "category": "编程助手"}
+{"ts": "2026-12-16T16:25:39Z", "full": "AlexsJones/llmfit", "stars": 41282, "todayStars": 204, "scope": "Rust", "rank": 6, "category": "编程助手"}
+{"ts": "2026-12-16T16:25:39Z", "full": "wshobson/agents", "stars": 43818, "todayStars": 203, "scope": "Python", "rank": 5, "category": "编程助手"}
+{"ts": "2026-12-16T16:25:39Z", "full": "t8y2/dbx", "stars": 33553, "todayStars": 191, "scope": "Rust", "rank": 4, "category": "MCP 与工具协议"}
+{"ts": "2026-12-16T16:25:39Z", "full": "anthropics/knowledge-work-plugins", "stars": 38293, "todayStars": 181, "scope": "Python", "rank": 7, "category": "应用与产品"}
+{"ts": "2026-12-16T16:25:39Z", "full": "jamwithai/production-agentic-rag-course", "stars": 10775, "todayStars": 170, "scope": "全站", "rank": 9, "category": "应用与产品"}
+{"ts": "2026-12-16T16:25:39Z", "full": "ardia-browser/ardia", "stars": 4421, "todayStars": 166, "scope": "Rust", "rank": 3, "category": "编程助手"}
+{"ts": "2026-12-16T16:25:39Z", "full": "Wei-Shaw/sub2api", "stars": 47599, "todayStars": 95, "scope": "Go", "rank": 21, "category": "应用与产品"}
+{"ts": "2026-12-16T16:25:39Z", "full": "sqfcyily/deva", "stars": 2340, "todayStars": 84, "scope": "TypeScript", "rank": 6, "category": "Agent 与工作流"}
+{"ts": "2026-12-16T16:25:39Z", "full": "HelixDB/helix-foundry", "stars": 2693, "todayStars": 80, "scope": "Go", "rank": 9, "category": "Agent 与工作流"}
+{"ts": "2026-12-16T16:25:39Z", "full": "google-research/timesfm", "stars": 36445, "todayStars": 56, "scope": "Python", "rank": 8, "category": "训练与微调"}
+{"ts": "2026-12-16T16:25:39Z", "full": "promptfoo/promptfoo", "stars": 28501, "todayStars": 52, "scope": "TypeScript", "rank": 10, "category": "RAG 与向量检索"}
+{"ts": "2026-12-16T16:25:39Z", "full": "beenuar/AiSOC", "stars": 9032, "todayStars": 51, "scope": "Python", "rank": 4, "category": "MCP 与工具协议"}
+{"ts": "2026-12-16T16:25:39Z", "full": "misakano7545/workbuddy2api-panel", "stars": 1974, "todayStars": 40, "scope": "Go", "rank": 10, "category": "应用与产品"}
+{"ts": "2026-12-16T16:25:39Z", "full": "max-sixty/worktrunk", "stars": 13052, "todayStars": 14, "scope": "Rust", "rank": 9, "category": "编程助手"}
+{"ts": "2026-12-16T16:25:39Z", "full": "yreidev/workbuddy2api-panel", "stars": 321, "todayStars": 5, "scope": "Go", "rank": 12, "category": "应用与产品"}
