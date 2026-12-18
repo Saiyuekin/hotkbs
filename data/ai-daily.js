@@ -1,7 +1,7 @@
 window.AI_DAILY = {
   "date": "2026-12-18",
   "baseline": false,
-  "generatedAt": "2026-12-18T01:04:05Z",
+  "generatedAt": "2026-12-18T07:27:13Z",
   "criteria": {
     "sources": [
       "GitHub Trending 全站日榜 + Python/TypeScript/JavaScript/Go/Rust 日榜",
@@ -29,7 +29,7 @@ window.AI_DAILY = {
     "searchScanned": 120,
     "scanned": 197,
     "kept": 120,
-    "newToday": 1,
+    "newToday": 0,
     "errors": 0,
     "byCategory": {
       "多模态生成": 14,
@@ -54,7 +54,7 @@ window.AI_DAILY = {
       "owner": "heygen-com",
       "url": "https://github.com/heygen-com/hyperframes",
       "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "stars": 109636,
+      "stars": 109780,
       "lang": "TypeScript",
       "topics": [],
       "category": "多模态生成",
@@ -74,7 +74,7 @@ window.AI_DAILY = {
       "owner": "BitterSecurity",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "desc": "Autonomous Hacking Agent for Red Team",
-      "stars": 19193,
+      "stars": 19463,
       "lang": "Python",
       "topics": [],
       "category": "Agent 与工作流",
@@ -94,7 +94,7 @@ window.AI_DAILY = {
       "owner": "mattpocock",
       "url": "https://github.com/mattpocock/skills",
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 350855,
+      "stars": 351218,
       "lang": "Shell",
       "topics": [],
       "category": "Agent 与工作流",
@@ -114,7 +114,7 @@ window.AI_DAILY = {
       "owner": "shanraisshan",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": 72513,
+      "stars": 72857,
       "lang": "HTML",
       "topics": [],
       "category": "编程助手",
@@ -134,7 +134,7 @@ window.AI_DAILY = {
       "owner": "openai",
       "url": "https://github.com/openai/plugins",
       "desc": "OpenAI Plugins",
-      "stars": 11247,
+      "stars": 11603,
       "lang": "JavaScript",
       "topics": [],
       "category": "应用与产品",
@@ -154,7 +154,7 @@ window.AI_DAILY = {
       "owner": "Leonxlnx",
       "url": "https://github.com/Leonxlnx/cinetic",
       "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 3030,
+      "stars": 3138,
       "lang": "TypeScript",
       "topics": [],
       "category": "编程助手",
@@ -174,7 +174,7 @@ window.AI_DAILY = {
       "owner": "obra",
       "url": "https://github.com/obra/superpowers",
       "desc": "An agentic skills framework & software development methodology that works.",
-      "stars": 339792,
+      "stars": 339984,
       "lang": "Shell",
       "topics": [],
       "category": "Agent 与工作流",
@@ -194,7 +194,7 @@ window.AI_DAILY = {
       "owner": "yetone",
       "url": "https://github.com/yetone/magpie",
       "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "stars": 49894,
+      "stars": 50022,
       "lang": "Go",
       "topics": [],
       "category": "编程助手",
@@ -214,7 +214,7 @@ window.AI_DAILY = {
       "owner": "Zaneris",
       "url": "https://github.com/Zaneris/passenger",
       "desc": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "stars": 2155,
+      "stars": 2227,
       "lang": "C#",
       "topics": [],
       "category": "编程助手",
@@ -234,7 +234,7 @@ window.AI_DAILY = {
       "owner": "jamwithai",
       "url": "https://github.com/jamwithai/production-agentic-rag-course",
       "desc": "",
-      "stars": 11149,
+      "stars": 11165,
       "lang": "Python",
       "topics": [],
       "category": "应用与产品",
@@ -254,7 +254,7 @@ window.AI_DAILY = {
       "owner": "yikart",
       "url": "https://github.com/yikart/AiToEarn",
       "desc": "Let's use AI to Earn!",
-      "stars": 29911,
+      "stars": 30082,
       "lang": "TypeScript",
       "topics": [],
       "category": "应用与产品",
@@ -274,7 +274,7 @@ window.AI_DAILY = {
       "owner": "truefoundry",
       "url": "https://github.com/truefoundry/trueforge",
       "desc": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
-      "stars": 7232,
+      "stars": 7251,
       "lang": "TypeScript",
       "topics": [],
       "category": "模型与推理",
@@ -294,7 +294,7 @@ window.AI_DAILY = {
       "owner": "google-gemini",
       "url": "https://github.com/google-gemini/gemini-skills",
       "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-      "stars": 5957,
+      "stars": 6194,
       "lang": "Python",
       "topics": [],
       "category": "模型与推理",
@@ -314,7 +314,7 @@ window.AI_DAILY = {
       "owner": "t8y2",
       "url": "https://github.com/t8y2/dbx",
       "desc": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
-      "stars": 33781,
+      "stars": 33855,
       "lang": "Rust",
       "topics": [],
       "category": "MCP 与工具协议",
@@ -334,7 +334,7 @@ window.AI_DAILY = {
       "owner": "addyosmani",
       "url": "https://github.com/addyosmani/agent-skills",
       "desc": "Production-grade engineering skills for AI coding agents.",
-      "stars": 125494,
+      "stars": 125528,
       "lang": "JavaScript",
       "topics": [],
       "category": "编程助手",
@@ -354,7 +354,7 @@ window.AI_DAILY = {
       "owner": "CodeWithCJ",
       "url": "https://github.com/CodeWithCJ/SparkyFitness",
       "desc": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.",
-      "stars": 7420,
+      "stars": 7436,
       "lang": "TypeScript",
       "topics": [],
       "category": "应用与产品",
@@ -374,7 +374,7 @@ window.AI_DAILY = {
       "owner": "ardia-browser",
       "url": "https://github.com/ardia-browser/ardia",
       "desc": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
-      "stars": 4648,
+      "stars": 4697,
       "lang": "Rust",
       "topics": [],
       "category": "编程助手",
@@ -391,7 +391,7 @@ window.AI_DAILY = {
     {
       "full": "vxcontrol/pentagi",
       "desc": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
-      "stars": 36441,
+      "stars": 36457,
       "todayStars": 96,
       "lang": "Go",
       "topics": [
@@ -423,7 +423,7 @@ window.AI_DAILY = {
       "owner": "elder-plinius",
       "url": "https://github.com/elder-plinius/T3MP3ST",
       "desc": "autonomous red teaming platform; multi-agent offensive-security meta-harness",
-      "stars": 7385,
+      "stars": 7399,
       "lang": "TypeScript",
       "topics": [],
       "category": "Agent 与工作流",
@@ -443,7 +443,7 @@ window.AI_DAILY = {
       "owner": "anthropics",
       "url": "https://github.com/anthropics/knowledge-work-plugins",
       "desc": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
-      "stars": 38384,
+      "stars": 38397,
       "lang": "Python",
       "topics": [],
       "category": "应用与产品",
@@ -463,7 +463,7 @@ window.AI_DAILY = {
       "owner": "cloudflare",
       "url": "https://github.com/cloudflare/cloudflare-os",
       "desc": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
-      "stars": 12087,
+      "stars": 12093,
       "lang": "TypeScript",
       "topics": [],
       "category": "Agent 与工作流",
@@ -483,7 +483,7 @@ window.AI_DAILY = {
       "owner": "Wan-Video",
       "url": "https://github.com/Wan-Video/Wan2.1",
       "desc": "Wan: Open and Advanced Large-Scale Video Generative Models",
-      "stars": 17724,
+      "stars": 17732,
       "lang": "Python",
       "topics": [],
       "category": "多模态生成",
@@ -503,7 +503,7 @@ window.AI_DAILY = {
       "owner": "PenglongHuang",
       "url": "https://github.com/PenglongHuang/chinese-novelist-skill",
       "desc": "🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 agent harness｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI novel writing skill",
-      "stars": 6485,
+      "stars": 6502,
       "lang": "JavaScript",
       "topics": [],
       "category": "Agent 与工作流",
@@ -523,7 +523,7 @@ window.AI_DAILY = {
       "owner": "sun168567",
       "url": "https://github.com/sun168567/cc-desk-tunnel",
       "desc": "在一台服务器上集中运行 Claude Code，让它在你的多台电脑上执行开发和操作，无公网的机器也能连入；会话在桌面、手机和终端之间共用 · Runs Claude Code centrally on a server and lets it work on your computers, including ones without a public IP; sessions are shared across desktop, phone and terminal",
-      "stars": 1790,
+      "stars": 1794,
       "lang": "TypeScript",
       "topics": [],
       "category": "应用与产品",
@@ -543,7 +543,7 @@ window.AI_DAILY = {
       "owner": "mastra-ai",
       "url": "https://github.com/mastra-ai/mastra",
       "desc": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
-      "stars": 30254,
+      "stars": 30262,
       "lang": "TypeScript",
       "topics": [],
       "category": "Agent 与工作流",
@@ -563,7 +563,7 @@ window.AI_DAILY = {
       "owner": "MemPalace",
       "url": "https://github.com/MemPalace/mempalace",
       "desc": "The best-benchmarked open-source AI memory system. And it's free.",
-      "stars": 60987,
+      "stars": 60990,
       "lang": "Python",
       "topics": [],
       "category": "应用与产品",
@@ -583,7 +583,7 @@ window.AI_DAILY = {
       "owner": "seaweedfs",
       "url": "https://github.com/seaweedfs/seaweedfs",
       "desc": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36642,
+      "stars": 36654,
       "lang": "Go",
       "topics": [],
       "category": "RAG 与向量检索",
@@ -603,7 +603,7 @@ window.AI_DAILY = {
       "owner": "skyhook-io",
       "url": "https://github.com/skyhook-io/radar",
       "desc": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
-      "stars": 4481,
+      "stars": 4482,
       "lang": "Go",
       "topics": [],
       "category": "MCP 与工具协议",
@@ -623,7 +623,7 @@ window.AI_DAILY = {
       "owner": "jaisurya-dev-art",
       "url": "https://github.com/jaisurya-dev-art/rigby2d",
       "desc": "Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs",
-      "stars": 607,
+      "stars": 609,
       "lang": "JavaScript",
       "topics": [],
       "category": "MCP 与工具协议",
@@ -663,7 +663,7 @@ window.AI_DAILY = {
       "owner": "soumatheusgomes",
       "url": "https://github.com/soumatheusgomes/vibe-coding-toolkit",
       "desc": "A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use.",
-      "stars": 2686,
+      "stars": 2687,
       "lang": "JavaScript",
       "topics": [],
       "category": "编程助手",
@@ -683,7 +683,7 @@ window.AI_DAILY = {
       "owner": "HiveForensics-AI",
       "url": "https://github.com/HiveForensics-AI/knolo-core",
       "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "stars": 226,
+      "stars": 231,
       "lang": "JavaScript",
       "topics": [],
       "category": "MCP 与工具协议",
@@ -694,7 +694,7 @@ window.AI_DAILY = {
       "todayStars": 7,
       "trendScope": "JavaScript",
       "trendRank": 12,
-      "isNew": true,
+      "isNew": false,
       "delta": 7
     },
     {
@@ -703,7 +703,7 @@ window.AI_DAILY = {
       "owner": "dsx-ai-factory",
       "url": "https://github.com/dsx-ai-factory/run-ai",
       "desc": "Run:ai is the AI workload orchestration platform for Kubernetes. This monorepo contains the control plane services, in-cluster Kubernetes operator/controllers, shared libraries and clients, the installer, and the local dev environment.",
-      "stars": 820,
+      "stars": 821,
       "lang": "Go",
       "topics": [],
       "category": "编程助手",
@@ -720,7 +720,7 @@ window.AI_DAILY = {
     {
       "full": "affaan-m/ECC",
       "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 324384,
+      "stars": 324463,
       "todayStars": 0,
       "lang": "JavaScript",
       "topics": [
@@ -742,12 +742,12 @@ window.AI_DAILY = {
       "owner": "affaan-m",
       "url": "https://github.com/affaan-m/ECC",
       "isNew": false,
-      "delta": 60
+      "delta": 79
     },
     {
       "full": "NousResearch/hermes-agent",
       "desc": "The agent that grows with you",
-      "stars": 273943,
+      "stars": 274023,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -769,12 +769,12 @@ window.AI_DAILY = {
       "owner": "NousResearch",
       "url": "https://github.com/NousResearch/hermes-agent",
       "isNew": false,
-      "delta": 30
+      "delta": 80
     },
     {
       "full": "firecrawl/firecrawl",
       "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "stars": 221421,
+      "stars": 221513,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -796,12 +796,12 @@ window.AI_DAILY = {
       "owner": "firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "isNew": false,
-      "delta": 38
+      "delta": 92
     },
     {
       "full": "DietrichGebert/ponytail",
       "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 215423,
+      "stars": 215612,
       "todayStars": 0,
       "lang": "JavaScript",
       "topics": [
@@ -823,12 +823,12 @@ window.AI_DAILY = {
       "owner": "DietrichGebert",
       "url": "https://github.com/DietrichGebert/ponytail",
       "isNew": false,
-      "delta": 77
+      "delta": 189
     },
     {
       "full": "n8n-io/n8n",
       "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 214487,
+      "stars": 214516,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -850,12 +850,12 @@ window.AI_DAILY = {
       "owner": "n8n-io",
       "url": "https://github.com/n8n-io/n8n",
       "isNew": false,
-      "delta": 14
+      "delta": 29
     },
     {
       "full": "ollama/ollama",
       "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "stars": 190533,
+      "stars": 190559,
       "todayStars": 0,
       "lang": "Go",
       "topics": [
@@ -877,12 +877,12 @@ window.AI_DAILY = {
       "owner": "ollama",
       "url": "https://github.com/ollama/ollama",
       "isNew": false,
-      "delta": 14
+      "delta": 26
     },
     {
       "full": "Significant-Gravitas/AutoGPT",
       "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "stars": 188584,
+      "stars": 188593,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -904,12 +904,12 @@ window.AI_DAILY = {
       "owner": "Significant-Gravitas",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "isNew": false,
-      "delta": 6
+      "delta": 9
     },
     {
       "full": "f/prompts.chat",
       "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "stars": 180235,
+      "stars": 180258,
       "todayStars": 0,
       "lang": "MDX",
       "topics": [
@@ -924,19 +924,19 @@ window.AI_DAILY = {
       ],
       "category": "编程助手",
       "createdAt": "2022-12-05",
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-18",
       "license": "NOASSERTION",
       "source": "search",
       "name": "prompts.chat",
       "owner": "f",
       "url": "https://github.com/f/prompts.chat",
       "isNew": false,
-      "delta": 5
+      "delta": 23
     },
     {
       "full": "huggingface/transformers",
       "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
-      "stars": 169981,
+      "stars": 169995,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -958,12 +958,12 @@ window.AI_DAILY = {
       "owner": "huggingface",
       "url": "https://github.com/huggingface/transformers",
       "isNew": false,
-      "delta": 12
+      "delta": 14
     },
     {
       "full": "langgenius/dify",
       "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 163249,
+      "stars": 163262,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -985,12 +985,12 @@ window.AI_DAILY = {
       "owner": "langgenius",
       "url": "https://github.com/langgenius/dify",
       "isNew": false,
-      "delta": 5
+      "delta": 13
     },
     {
       "full": "Graphify-Labs/graphify",
       "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 162159,
+      "stars": 162245,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -1012,12 +1012,12 @@ window.AI_DAILY = {
       "owner": "Graphify-Labs",
       "url": "https://github.com/Graphify-Labs/graphify",
       "isNew": false,
-      "delta": 42
+      "delta": 86
     },
     {
       "full": "open-webui/open-webui",
       "desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 161373,
+      "stars": 161400,
       "todayStars": 0,
       "lang": "Svelte",
       "topics": [
@@ -1039,12 +1039,12 @@ window.AI_DAILY = {
       "owner": "open-webui",
       "url": "https://github.com/open-webui/open-webui",
       "isNew": false,
-      "delta": 6
+      "delta": 27
     },
     {
       "full": "langchain-ai/langchain",
       "desc": "The agent engineering platform.",
-      "stars": 150920,
+      "stars": 150933,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -1059,19 +1059,19 @@ window.AI_DAILY = {
       ],
       "category": "编程助手",
       "createdAt": "2022-10-17",
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "license": "MIT",
       "source": "search",
       "name": "langchain",
       "owner": "langchain-ai",
       "url": "https://github.com/langchain-ai/langchain",
       "isNew": false,
-      "delta": 4
+      "delta": 13
     },
     {
       "full": "harry0703/MoneyPrinterTurbo",
       "desc": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "stars": 149586,
+      "stars": 149624,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -1093,12 +1093,12 @@ window.AI_DAILY = {
       "owner": "harry0703",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "isNew": false,
-      "delta": 9
+      "delta": 38
     },
     {
       "full": "JuliusBrussee/caveman",
       "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "stars": 127296,
+      "stars": 127346,
       "todayStars": 0,
       "lang": "Go",
       "topics": [
@@ -1120,12 +1120,12 @@ window.AI_DAILY = {
       "owner": "JuliusBrussee",
       "url": "https://github.com/JuliusBrussee/caveman",
       "isNew": false,
-      "delta": 19
+      "delta": 50
     },
     {
       "full": "TauricResearch/TradingAgents",
       "desc": "TradingAgents: Towards Agentic Finance Research",
-      "stars": 126597,
+      "stars": 126621,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -1145,12 +1145,12 @@ window.AI_DAILY = {
       "owner": "TauricResearch",
       "url": "https://github.com/TauricResearch/TradingAgents",
       "isNew": false,
-      "delta": 14
+      "delta": 24
     },
     {
       "full": "paperclipai/paperclip",
       "desc": "The open-source app everyone uses to manage agents at work",
-      "stars": 122711,
+      "stars": 122760,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -1172,12 +1172,12 @@ window.AI_DAILY = {
       "owner": "paperclipai",
       "url": "https://github.com/paperclipai/paperclip",
       "isNew": false,
-      "delta": 31
+      "delta": 49
     },
     {
       "full": "Panniantong/Agent-Reach",
       "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "stars": 121723,
+      "stars": 121794,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -1199,12 +1199,12 @@ window.AI_DAILY = {
       "owner": "Panniantong",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "isNew": false,
-      "delta": 20
+      "delta": 71
     },
     {
       "full": "career-ops-hq/career-ops",
       "desc": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 89207,
+      "stars": 89258,
       "todayStars": 0,
       "lang": "JavaScript",
       "topics": [
@@ -1219,19 +1219,19 @@ window.AI_DAILY = {
       ],
       "category": "模型与推理",
       "createdAt": "2026-04-04",
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "license": "MIT",
       "source": "search",
       "name": "career-ops",
       "owner": "career-ops-hq",
       "url": "https://github.com/career-ops-hq/career-ops",
       "isNew": false,
-      "delta": 18
+      "delta": 51
     },
     {
       "full": "ChatGPTNextWeb/NextChat",
       "desc": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
-      "stars": 88972,
+      "stars": 88970,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -1253,12 +1253,12 @@ window.AI_DAILY = {
       "owner": "ChatGPTNextWeb",
       "url": "https://github.com/ChatGPTNextWeb/NextChat",
       "isNew": false,
-      "delta": 1
+      "delta": -2
     },
     {
       "full": "hugohe3/ppt-master",
       "desc": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
-      "stars": 85333,
+      "stars": 85398,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -1273,19 +1273,19 @@ window.AI_DAILY = {
       ],
       "category": "模型与推理",
       "createdAt": "2025-12-10",
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "license": "MIT",
       "source": "search",
       "name": "ppt-master",
       "owner": "hugohe3",
       "url": "https://github.com/hugohe3/ppt-master",
       "isNew": false,
-      "delta": 16
+      "delta": 65
     },
     {
       "full": "ruvnet/ruflo",
       "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "stars": 84614,
+      "stars": 84639,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -1300,19 +1300,19 @@ window.AI_DAILY = {
       ],
       "category": "RAG 与向量检索",
       "createdAt": "2025-06-02",
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "license": "MIT",
       "source": "search",
       "name": "ruflo",
       "owner": "ruvnet",
       "url": "https://github.com/ruvnet/ruflo",
       "isNew": false,
-      "delta": 16
+      "delta": 25
     },
     {
       "full": "shareAI-lab/learn-claude-code",
       "desc": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
-      "stars": 81782,
+      "stars": 81788,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -1334,12 +1334,12 @@ window.AI_DAILY = {
       "owner": "shareAI-lab",
       "url": "https://github.com/shareAI-lab/learn-claude-code",
       "isNew": false,
-      "delta": 3
+      "delta": 6
     },
     {
       "full": "ZhuLinsen/daily_stock_analysis",
       "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "stars": 77493,
+      "stars": 77511,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -1360,12 +1360,12 @@ window.AI_DAILY = {
       "owner": "ZhuLinsen",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "isNew": false,
-      "delta": 2
+      "delta": 18
     },
     {
       "full": "jingyaogong/minimind",
       "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "stars": 77337,
+      "stars": 77375,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -1381,12 +1381,12 @@ window.AI_DAILY = {
       "owner": "jingyaogong",
       "url": "https://github.com/jingyaogong/minimind",
       "isNew": false,
-      "delta": 5
+      "delta": 38
     },
     {
       "full": "thedaviddias/Front-End-Checklist",
       "desc": "🗂 The essential checklist for modern web development, for humans and AI agents",
-      "stars": 75038,
+      "stars": 75040,
       "todayStars": 0,
       "lang": "MDX",
       "topics": [
@@ -1408,12 +1408,39 @@ window.AI_DAILY = {
       "owner": "thedaviddias",
       "url": "https://github.com/thedaviddias/Front-End-Checklist",
       "isNew": false,
-      "delta": 1
+      "delta": 2
+    },
+    {
+      "full": "ccch1mneyyy/dsh-Go",
+      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 62242,
+      "todayStars": 0,
+      "lang": "Dart",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "category": "模型与推理",
+      "createdAt": "2026-10-25",
+      "pushedAt": "2026-12-18",
+      "license": "AGPL-3.0",
+      "source": "search",
+      "name": "dsh-Go",
+      "owner": "ccch1mneyyy",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "isNew": false,
+      "delta": 660
     },
     {
       "full": "microsoft/autogen",
       "desc": "A programming framework for agentic AI",
-      "stars": 62006,
+      "stars": 62007,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -1440,7 +1467,7 @@ window.AI_DAILY = {
     {
       "full": "bojieli/ai-agent-book",
       "desc": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
-      "stars": 61693,
+      "stars": 61713,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -1462,39 +1489,12 @@ window.AI_DAILY = {
       "owner": "bojieli",
       "url": "https://github.com/bojieli/ai-agent-book",
       "isNew": false,
-      "delta": 5
-    },
-    {
-      "full": "ccch1mneyyy/dsh-Go",
-      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "stars": 61582,
-      "todayStars": 0,
-      "lang": "Dart",
-      "topics": [
-        "ai-agent",
-        "android",
-        "android-app",
-        "coding-agent",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin"
-      ],
-      "category": "模型与推理",
-      "createdAt": "2026-10-25",
-      "pushedAt": "2026-12-17",
-      "license": "AGPL-3.0",
-      "source": "search",
-      "name": "dsh-Go",
-      "owner": "ccch1mneyyy",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "isNew": false,
-      "delta": 141
+      "delta": 20
     },
     {
       "full": "CherryHQ/cherry-studio",
       "desc": "Your AI workspace for models, agents, and productivity.",
-      "stars": 54515,
+      "stars": 54525,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -1516,12 +1516,12 @@ window.AI_DAILY = {
       "owner": "CherryHQ",
       "url": "https://github.com/CherryHQ/cherry-studio",
       "isNew": false,
-      "delta": 5
+      "delta": 10
     },
     {
       "full": "HKUDS/nanobot",
       "desc": "Your lightweight open-source personal agent.",
-      "stars": 50835,
+      "stars": 50848,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -1536,19 +1536,19 @@ window.AI_DAILY = {
       ],
       "category": "模型与推理",
       "createdAt": "2026-02-01",
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "license": "MIT",
       "source": "search",
       "name": "nanobot",
       "owner": "HKUDS",
       "url": "https://github.com/HKUDS/nanobot",
       "isNew": false,
-      "delta": 0
+      "delta": 13
     },
     {
       "full": "zhayujie/CowAgent",
       "desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
-      "stars": 48394,
+      "stars": 48398,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -1563,19 +1563,19 @@ window.AI_DAILY = {
       ],
       "category": "模型与推理",
       "createdAt": "2022-08-07",
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "license": "MIT",
       "source": "search",
       "name": "CowAgent",
       "owner": "zhayujie",
       "url": "https://github.com/zhayujie/CowAgent",
       "isNew": false,
-      "delta": 0
+      "delta": 4
     },
     {
       "full": "LibreChat-AI/LibreChat",
       "desc": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-      "stars": 48329,
+      "stars": 48343,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -1597,12 +1597,12 @@ window.AI_DAILY = {
       "owner": "LibreChat-AI",
       "url": "https://github.com/LibreChat-AI/LibreChat",
       "isNew": false,
-      "delta": 3
+      "delta": 14
     },
     {
       "full": "siyuan-note/siyuan",
       "desc": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
-      "stars": 47734,
+      "stars": 47738,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -1624,12 +1624,12 @@ window.AI_DAILY = {
       "owner": "siyuan-note",
       "url": "https://github.com/siyuan-note/siyuan",
       "isNew": false,
-      "delta": 1
+      "delta": 4
     },
     {
       "full": "BaaRai/ARTEX",
       "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "stars": 45143,
+      "stars": 45424,
       "todayStars": 0,
       "lang": "Go",
       "topics": [
@@ -1651,12 +1651,12 @@ window.AI_DAILY = {
       "owner": "BaaRai",
       "url": "https://github.com/BaaRai/ARTEX",
       "isNew": false,
-      "delta": 131
+      "delta": 281
     },
     {
       "full": "ray-project/ray",
       "desc": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.",
-      "stars": 44556,
+      "stars": 44558,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -1678,12 +1678,12 @@ window.AI_DAILY = {
       "owner": "ray-project",
       "url": "https://github.com/ray-project/ray",
       "isNew": false,
-      "delta": 1
+      "delta": 2
     },
     {
       "full": "chatboxai/chatbox",
       "desc": "Powerful AI Client",
-      "stars": 42799,
+      "stars": 42800,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -1698,7 +1698,7 @@ window.AI_DAILY = {
       ],
       "category": "应用与产品",
       "createdAt": "2023-03-06",
-      "pushedAt": "2026-12-11",
+      "pushedAt": "2026-12-18",
       "license": "GPL-3.0",
       "source": "search",
       "name": "chatbox",
@@ -1710,7 +1710,7 @@ window.AI_DAILY = {
     {
       "full": "ToolJet/ToolJet",
       "desc": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
-      "stars": 41395,
+      "stars": 41399,
       "todayStars": 0,
       "lang": "HTML",
       "topics": [
@@ -1725,19 +1725,19 @@ window.AI_DAILY = {
       ],
       "category": "多模态生成",
       "createdAt": "2021-03-30",
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "license": "AGPL-3.0",
       "source": "search",
       "name": "ToolJet",
       "owner": "ToolJet",
       "url": "https://github.com/ToolJet/ToolJet",
       "isNew": false,
-      "delta": 1
+      "delta": 4
     },
     {
       "full": "can1357/oh-my-pi",
       "desc": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
-      "stars": 41336,
+      "stars": 41354,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -1759,12 +1759,12 @@ window.AI_DAILY = {
       "owner": "can1357",
       "url": "https://github.com/can1357/oh-my-pi",
       "isNew": false,
-      "delta": 7
+      "delta": 18
     },
     {
       "full": "codewhale-hq/Codewhale",
       "desc": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
-      "stars": 41271,
+      "stars": 41270,
       "todayStars": 0,
       "lang": "Rust",
       "topics": [
@@ -1786,12 +1786,12 @@ window.AI_DAILY = {
       "owner": "codewhale-hq",
       "url": "https://github.com/codewhale-hq/Codewhale",
       "isNew": false,
-      "delta": 1
+      "delta": -1
     },
     {
       "full": "HKUDS/Vibe-Trading",
       "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "stars": 40197,
+      "stars": 40208,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -1806,19 +1806,19 @@ window.AI_DAILY = {
       ],
       "category": "模型与推理",
       "createdAt": "2026-04-01",
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "license": "MIT",
       "source": "search",
       "name": "Vibe-Trading",
       "owner": "HKUDS",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "isNew": false,
-      "delta": 7
+      "delta": 11
     },
     {
       "full": "Tencent/WeKnora",
       "desc": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
-      "stars": 39639,
+      "stars": 39665,
       "todayStars": 0,
       "lang": "Go",
       "topics": [
@@ -1833,19 +1833,19 @@ window.AI_DAILY = {
       ],
       "category": "应用与产品",
       "createdAt": "2025-07-22",
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "license": "NOASSERTION",
       "source": "search",
       "name": "WeKnora",
       "owner": "Tencent",
       "url": "https://github.com/Tencent/WeKnora",
       "isNew": false,
-      "delta": 1
+      "delta": 26
     },
     {
       "full": "agentscope-ai/agentscope",
       "desc": "Build and run agents you can see, understand and trust.",
-      "stars": 37689,
+      "stars": 37709,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -1860,19 +1860,19 @@ window.AI_DAILY = {
       ],
       "category": "Agent 与工作流",
       "createdAt": "2024-01-12",
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "license": "Apache-2.0",
       "source": "search",
       "name": "agentscope",
       "owner": "agentscope-ai",
       "url": "https://github.com/agentscope-ai/agentscope",
       "isNew": false,
-      "delta": 1
+      "delta": 20
     },
     {
       "full": "1Panel-dev/1Panel",
       "desc": "🔥 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform. 1Panel 是专门为 AI 服务器打造的管理面板。",
-      "stars": 37669,
+      "stars": 37672,
       "todayStars": 0,
       "lang": "Go",
       "topics": [
@@ -1887,19 +1887,19 @@ window.AI_DAILY = {
       ],
       "category": "应用与产品",
       "createdAt": "2022-07-19",
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "license": "GPL-3.0",
       "source": "search",
       "name": "1Panel",
       "owner": "1Panel-dev",
       "url": "https://github.com/1Panel-dev/1Panel",
       "isNew": false,
-      "delta": 0
+      "delta": 3
     },
     {
       "full": "freestylefly/awesome-gpt-image-2",
       "desc": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。",
-      "stars": 36744,
+      "stars": 36747,
       "todayStars": 0,
       "lang": "JavaScript",
       "topics": [
@@ -1921,7 +1921,7 @@ window.AI_DAILY = {
       "owner": "freestylefly",
       "url": "https://github.com/freestylefly/awesome-gpt-image-2",
       "isNew": false,
-      "delta": 1
+      "delta": 3
     },
     {
       "full": "Zackriya-Solutions/meetily",
@@ -1948,12 +1948,12 @@ window.AI_DAILY = {
       "owner": "Zackriya-Solutions",
       "url": "https://github.com/Zackriya-Solutions/meetily",
       "isNew": false,
-      "delta": 1
+      "delta": 0
     },
     {
       "full": "feder-cr/Jobs_Applier_AI_Agent",
       "desc": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.",
-      "stars": 32876,
+      "stars": 32882,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -1975,12 +1975,12 @@ window.AI_DAILY = {
       "owner": "feder-cr",
       "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
       "isNew": false,
-      "delta": 0
+      "delta": 6
     },
     {
       "full": "gitleaks/gitleaks",
       "desc": "Find secrets with Gitleaks 🔑",
-      "stars": 31915,
+      "stars": 31920,
       "todayStars": 0,
       "lang": "Go",
       "topics": [
@@ -2002,12 +2002,12 @@ window.AI_DAILY = {
       "owner": "gitleaks",
       "url": "https://github.com/gitleaks/gitleaks",
       "isNew": false,
-      "delta": 7
+      "delta": 5
     },
     {
       "full": "e2b-dev/awesome-ai-agents",
       "desc": "A list of AI autonomous agents",
-      "stars": 31373,
+      "stars": 31378,
       "todayStars": 0,
       "lang": "",
       "topics": [
@@ -2029,7 +2029,7 @@ window.AI_DAILY = {
       "owner": "e2b-dev",
       "url": "https://github.com/e2b-dev/awesome-ai-agents",
       "isNew": false,
-      "delta": 2
+      "delta": 5
     },
     {
       "full": "simstudioai/sim",
@@ -2056,12 +2056,12 @@ window.AI_DAILY = {
       "owner": "simstudioai",
       "url": "https://github.com/simstudioai/sim",
       "isNew": false,
-      "delta": 1
+      "delta": 0
     },
     {
       "full": "OthmanAdi/planning-with-files",
       "desc": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
-      "stars": 28648,
+      "stars": 28656,
       "todayStars": 0,
       "lang": "Shell",
       "topics": [
@@ -2083,12 +2083,12 @@ window.AI_DAILY = {
       "owner": "OthmanAdi",
       "url": "https://github.com/OthmanAdi/planning-with-files",
       "isNew": false,
-      "delta": 1
+      "delta": 8
     },
     {
       "full": "Budibase/budibase",
       "desc": "AI agents, automations and apps that run your operations. Model agnostic.",
-      "stars": 28478,
+      "stars": 28479,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -2110,12 +2110,12 @@ window.AI_DAILY = {
       "owner": "Budibase",
       "url": "https://github.com/Budibase/budibase",
       "isNew": false,
-      "delta": 0
+      "delta": 1
     },
     {
       "full": "Fosowl/agenticSeek",
       "desc": "Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.",
-      "stars": 27761,
+      "stars": 27762,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -2142,7 +2142,7 @@ window.AI_DAILY = {
     {
       "full": "activepieces/activepieces",
       "desc": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
-      "stars": 26161,
+      "stars": 26167,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -2164,12 +2164,12 @@ window.AI_DAILY = {
       "owner": "activepieces",
       "url": "https://github.com/activepieces/activepieces",
       "isNew": false,
-      "delta": 1
+      "delta": 6
     },
     {
       "full": "langbot-app/LangBot",
       "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "stars": 25590,
+      "stars": 25677,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -2184,19 +2184,19 @@ window.AI_DAILY = {
       ],
       "category": "应用与产品",
       "createdAt": "2022-12-07",
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "license": "Apache-2.0",
       "source": "search",
       "name": "LangBot",
       "owner": "langbot-app",
       "url": "https://github.com/langbot-app/LangBot",
       "isNew": false,
-      "delta": 23
+      "delta": 87
     },
     {
       "full": "nocobase/nocobase",
       "desc": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.",
-      "stars": 25306,
+      "stars": 25308,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -2218,12 +2218,12 @@ window.AI_DAILY = {
       "owner": "nocobase",
       "url": "https://github.com/nocobase/nocobase",
       "isNew": false,
-      "delta": -1
+      "delta": 2
     },
     {
       "full": "NirDiamant/GenAI_Agents",
       "desc": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
-      "stars": 25291,
+      "stars": 25293,
       "todayStars": 0,
       "lang": "Jupyter Notebook",
       "topics": [
@@ -2245,12 +2245,12 @@ window.AI_DAILY = {
       "owner": "NirDiamant",
       "url": "https://github.com/NirDiamant/GenAI_Agents",
       "isNew": false,
-      "delta": 3
+      "delta": 2
     },
     {
       "full": "temporalio/temporal",
       "desc": "Temporal service",
-      "stars": 25138,
+      "stars": 25147,
       "todayStars": 0,
       "lang": "Go",
       "topics": [
@@ -2272,12 +2272,12 @@ window.AI_DAILY = {
       "owner": "temporalio",
       "url": "https://github.com/temporalio/temporal",
       "isNew": false,
-      "delta": 0
+      "delta": 9
     },
     {
       "full": "different-ai/openwork",
       "desc": "The open-source alternative to Claude Cowork (powered by opencode)",
-      "stars": 24811,
+      "stars": 24814,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -2299,12 +2299,12 @@ window.AI_DAILY = {
       "owner": "different-ai",
       "url": "https://github.com/different-ai/openwork",
       "isNew": false,
-      "delta": 0
+      "delta": 3
     },
     {
       "full": "HBAI-Ltd/Toonflow-app",
       "desc": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.",
-      "stars": 24736,
+      "stars": 24761,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -2326,12 +2326,12 @@ window.AI_DAILY = {
       "owner": "HBAI-Ltd",
       "url": "https://github.com/HBAI-Ltd/Toonflow-app",
       "isNew": false,
-      "delta": 3
+      "delta": 25
     },
     {
       "full": "1Panel-dev/MaxKB",
       "desc": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。",
-      "stars": 23413,
+      "stars": 23419,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -2346,19 +2346,19 @@ window.AI_DAILY = {
       ],
       "category": "应用与产品",
       "createdAt": "2023-09-14",
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "license": "GPL-3.0",
       "source": "search",
       "name": "MaxKB",
       "owner": "1Panel-dev",
       "url": "https://github.com/1Panel-dev/MaxKB",
       "isNew": false,
-      "delta": 0
+      "delta": 6
     },
     {
       "full": "dyad-sh/dyad",
       "desc": "Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it!",
-      "stars": 22614,
+      "stars": 22617,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -2380,12 +2380,12 @@ window.AI_DAILY = {
       "owner": "dyad-sh",
       "url": "https://github.com/dyad-sh/dyad",
       "isNew": false,
-      "delta": 0
+      "delta": 3
     },
     {
       "full": "lss233/kirara-ai",
       "desc": "🤖 可 DIY 的 多模态 AI 聊天机器人 | 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 | 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 |",
-      "stars": 19515,
+      "stars": 19532,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -2407,12 +2407,12 @@ window.AI_DAILY = {
       "owner": "lss233",
       "url": "https://github.com/lss233/kirara-ai",
       "isNew": false,
-      "delta": 6
+      "delta": 17
     },
     {
       "full": "triggerdotdev/trigger.dev",
       "desc": "Trigger.dev – build and deploy durable AI agents and workflows",
-      "stars": 16974,
+      "stars": 16975,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -2439,7 +2439,7 @@ window.AI_DAILY = {
     {
       "full": "HKUDS/DeepCode",
       "desc": "\"DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)\"",
-      "stars": 16934,
+      "stars": 16935,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -2456,12 +2456,12 @@ window.AI_DAILY = {
       "owner": "HKUDS",
       "url": "https://github.com/HKUDS/DeepCode",
       "isNew": false,
-      "delta": -1
+      "delta": 1
     },
     {
       "full": "dagster-io/dagster",
       "desc": "An orchestration platform for the development, production, and observation of data assets.",
-      "stars": 16557,
+      "stars": 16560,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -2476,19 +2476,19 @@ window.AI_DAILY = {
       ],
       "category": "多模态生成",
       "createdAt": "2018-04-30",
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "license": "Apache-2.0",
       "source": "search",
       "name": "dagster",
       "owner": "dagster-io",
       "url": "https://github.com/dagster-io/dagster",
       "isNew": false,
-      "delta": 0
+      "delta": 3
     },
     {
       "full": "CodebuffAI/freebuff",
       "desc": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
-      "stars": 14823,
+      "stars": 14834,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -2503,19 +2503,19 @@ window.AI_DAILY = {
       ],
       "category": "RAG 与向量检索",
       "createdAt": "2024-07-09",
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "license": "Apache-2.0",
       "source": "search",
       "name": "freebuff",
       "owner": "CodebuffAI",
       "url": "https://github.com/CodebuffAI/freebuff",
       "isNew": false,
-      "delta": 3
+      "delta": 11
     },
     {
       "full": "fathah/hermes-desktop",
       "desc": "Desktop Companion for Hermes Agent",
-      "stars": 14699,
+      "stars": 14700,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -2540,7 +2540,7 @@ window.AI_DAILY = {
     {
       "full": "lsdefine/GenericAgent",
       "desc": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
-      "stars": 14581,
+      "stars": 14580,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -2562,12 +2562,12 @@ window.AI_DAILY = {
       "owner": "lsdefine",
       "url": "https://github.com/lsdefine/GenericAgent",
       "isNew": false,
-      "delta": 0
+      "delta": -1
     },
     {
       "full": "openvinotoolkit/openvino",
       "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "stars": 13886,
+      "stars": 13889,
       "todayStars": 0,
       "lang": "C++",
       "topics": [
@@ -2589,7 +2589,7 @@ window.AI_DAILY = {
       "owner": "openvinotoolkit",
       "url": "https://github.com/openvinotoolkit/openvino",
       "isNew": false,
-      "delta": 0
+      "delta": 3
     },
     {
       "full": "Lightning-AI/litgpt",
@@ -2620,7 +2620,7 @@ window.AI_DAILY = {
     {
       "full": "FareedKhan-dev/kimi-k3-in-c",
       "desc": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
-      "stars": 13334,
+      "stars": 13338,
       "todayStars": 0,
       "lang": "C",
       "topics": [
@@ -2642,7 +2642,7 @@ window.AI_DAILY = {
       "owner": "FareedKhan-dev",
       "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
       "isNew": false,
-      "delta": 0
+      "delta": 4
     },
     {
       "full": "bentoml/OpenLLM",
@@ -2674,7 +2674,7 @@ window.AI_DAILY = {
     {
       "full": "elie222/rakazo",
       "desc": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
-      "stars": 12043,
+      "stars": 12056,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -2696,7 +2696,7 @@ window.AI_DAILY = {
       "owner": "elie222",
       "url": "https://github.com/elie222/rakazo",
       "isNew": false,
-      "delta": 5
+      "delta": 13
     },
     {
       "full": "spinabot/brigade",
@@ -2728,7 +2728,7 @@ window.AI_DAILY = {
     {
       "full": "aden-hive/hive",
       "desc": "Multi-Agent Harness for Production AI",
-      "stars": 11221,
+      "stars": 11222,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -2750,12 +2750,12 @@ window.AI_DAILY = {
       "owner": "aden-hive",
       "url": "https://github.com/aden-hive/hive",
       "isNew": false,
-      "delta": 0
+      "delta": 1
     },
     {
       "full": "strands-agents/harness-sdk",
       "desc": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.",
-      "stars": 9511,
+      "stars": 9512,
       "todayStars": 0,
       "lang": "TypeScript",
       "topics": [
@@ -2777,12 +2777,12 @@ window.AI_DAILY = {
       "owner": "strands-agents",
       "url": "https://github.com/strands-agents/harness-sdk",
       "isNew": false,
-      "delta": 0
+      "delta": 1
     },
     {
       "full": "0xPlaygrounds/rig",
       "desc": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
-      "stars": 9485,
+      "stars": 9486,
       "todayStars": 0,
       "lang": "Rust",
       "topics": [
@@ -2804,12 +2804,12 @@ window.AI_DAILY = {
       "owner": "0xPlaygrounds",
       "url": "https://github.com/0xPlaygrounds/rig",
       "isNew": false,
-      "delta": 0
+      "delta": 1
     },
     {
       "full": "OpenSPG/KAG",
       "desc": "KAG is a logical form-guided reasoning and retrieval framework based on OpenSPG engine and LLMs.  It is used to build logical reasoning and factual Q&A solutions for professional domain knowledge bases. It can effectively overcome the shortcomings of the traditional RAG vector similarity calculation model.",
-      "stars": 9232,
+      "stars": 9233,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -2833,7 +2833,7 @@ window.AI_DAILY = {
     {
       "full": "bentoml/BentoML",
       "desc": "The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more!",
-      "stars": 8980,
+      "stars": 8981,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -2855,12 +2855,12 @@ window.AI_DAILY = {
       "owner": "bentoml",
       "url": "https://github.com/bentoml/BentoML",
       "isNew": false,
-      "delta": 0
+      "delta": 1
     },
     {
       "full": "bojieli/ai-infra-book",
       "desc": "《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配套计算工具与实验",
-      "stars": 8868,
+      "stars": 8876,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -2882,12 +2882,12 @@ window.AI_DAILY = {
       "owner": "bojieli",
       "url": "https://github.com/bojieli/ai-infra-book",
       "isNew": false,
-      "delta": 0
+      "delta": 8
     },
     {
       "full": "ai-dynamo/dynamo",
       "desc": "A Datacenter Scale Distributed Inference Serving Framework",
-      "stars": 8730,
+      "stars": 8734,
       "todayStars": 0,
       "lang": "Rust",
       "topics": [
@@ -2909,12 +2909,12 @@ window.AI_DAILY = {
       "owner": "ai-dynamo",
       "url": "https://github.com/ai-dynamo/dynamo",
       "isNew": false,
-      "delta": 0
+      "delta": 4
     },
     {
       "full": "EvoMap/evolver",
       "desc": "The GEP-powered self-evolving engine for AI agents. Auditable evolution with Genes, Capsules, and Events. | evomap.ai",
-      "stars": 8727,
+      "stars": 8728,
       "todayStars": 0,
       "lang": "JavaScript",
       "topics": [
@@ -2941,7 +2941,7 @@ window.AI_DAILY = {
     {
       "full": "InternLM/lmdeploy",
       "desc": "LMDeploy is a toolkit for compressing, deploying, and serving LLMs.",
-      "stars": 8177,
+      "stars": 8178,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -2956,14 +2956,14 @@ window.AI_DAILY = {
       ],
       "category": "MCP 与工具协议",
       "createdAt": "2023-06-15",
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "license": "Apache-2.0",
       "source": "search",
       "name": "lmdeploy",
       "owner": "InternLM",
       "url": "https://github.com/InternLM/lmdeploy",
       "isNew": false,
-      "delta": 0
+      "delta": 1
     },
     {
       "full": "algorithmicsuperintelligence/openevolve",
@@ -2983,19 +2983,19 @@ window.AI_DAILY = {
       ],
       "category": "MCP 与工具协议",
       "createdAt": "2025-05-15",
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-18",
       "license": "Apache-2.0",
       "source": "search",
       "name": "openevolve",
       "owner": "algorithmicsuperintelligence",
       "url": "https://github.com/algorithmicsuperintelligence/openevolve",
       "isNew": false,
-      "delta": 1
+      "delta": 0
     },
     {
       "full": "open-compass/opencompass",
       "desc": "OpenCompass is an LLM evaluation platform, supporting a wide range of models from OpenAI, Anthropic, Gemini, Qwen, GLM, DeepSeek, etc, across 100+ datasets covering knowledge, reasoning, coding, science, language, long-context, and safety.",
-      "stars": 7699,
+      "stars": 7701,
       "todayStars": 0,
       "lang": "Python",
       "topics": [
@@ -3007,14 +3007,14 @@ window.AI_DAILY = {
       ],
       "category": "训练与微调",
       "createdAt": "2023-06-15",
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-18",
       "license": "Apache-2.0",
       "source": "search",
       "name": "opencompass",
       "owner": "open-compass",
       "url": "https://github.com/open-compass/opencompass",
       "isNew": false,
-      "delta": 0
+      "delta": 2
     },
     {
       "full": "drumih/turbo-fieldfare",
