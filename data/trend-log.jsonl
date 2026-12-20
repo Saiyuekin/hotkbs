@@ -824,3 +824,41 @@
 {"ts": "2026-12-20T13:53:35Z", "full": "milvus-io/milvus", "stars": 46915, "todayStars": 8, "scope": "Go", "rank": 14, "category": "RAG 与向量检索"}
 {"ts": "2026-12-20T13:53:35Z", "full": "mistralai/mistral-vibe", "stars": 5679, "todayStars": 8, "scope": "Python", "rank": 13, "category": "编程助手"}
 {"ts": "2026-12-20T13:53:35Z", "full": "assistant-ui/assistant-ui", "stars": 13692, "todayStars": 4, "scope": "TypeScript", "rank": 14, "category": "应用与产品"}
+{"ts": "2026-12-20T18:00:56Z", "full": "Leonxlnx/cinetic", "stars": 6468, "todayStars": 1368, "scope": "全站", "rank": 3, "category": "编程助手"}
+{"ts": "2026-12-20T18:00:56Z", "full": "google/GNM", "stars": 3871, "todayStars": 1241, "scope": "全站", "rank": 1, "category": "模型与推理"}
+{"ts": "2026-12-20T18:00:56Z", "full": "HKUDS/Vibe-Trading", "stars": 41010, "todayStars": 660, "scope": "Python", "rank": 9, "category": "模型与推理"}
+{"ts": "2026-12-20T18:00:56Z", "full": "0x4m4/hexstrike-ai", "stars": 16117, "todayStars": 632, "scope": "Python", "rank": 12, "category": "MCP 与工具协议"}
+{"ts": "2026-12-20T18:00:56Z", "full": "sickn33/agentic-awesome-skills", "stars": 52601, "todayStars": 613, "scope": "全站", "rank": 7, "category": "MCP 与工具协议"}
+{"ts": "2026-12-20T18:00:56Z", "full": "affaan-m/ECC", "stars": 325618, "todayStars": 586, "scope": "JavaScript", "rank": 5, "category": "编程助手"}
+{"ts": "2026-12-20T18:00:56Z", "full": "google-gemini/gemini-skills", "stars": 7408, "todayStars": 564, "scope": "Python", "rank": 11, "category": "模型与推理"}
+{"ts": "2026-12-20T18:00:56Z", "full": "fastrepl/anarlog", "stars": 11523, "todayStars": 532, "scope": "全站", "rank": 10, "category": "Agent 与工作流"}
+{"ts": "2026-12-20T18:00:56Z", "full": "tashfeenahmed/freellmapi", "stars": 67444, "todayStars": 354, "scope": "TypeScript", "rank": 5, "category": "编程助手"}
+{"ts": "2026-12-20T18:00:56Z", "full": "NVIDIA/physicsnemo", "stars": 4288, "todayStars": 326, "scope": "Python", "rank": 6, "category": "训练与微调"}
+{"ts": "2026-12-20T18:00:56Z", "full": "HiveForensics-AI/knolo-core", "stars": 694, "todayStars": 326, "scope": "全站", "rank": 2, "category": "MCP 与工具协议"}
+{"ts": "2026-12-20T18:00:56Z", "full": "kalil0321/reverse-api-engineer", "stars": 6343, "todayStars": 256, "scope": "Python", "rank": 7, "category": "编程助手"}
+{"ts": "2026-12-20T18:00:56Z", "full": "antirez/ds4", "stars": 24994, "todayStars": 202, "scope": "全站", "rank": 6, "category": "模型与推理"}
+{"ts": "2026-12-20T18:00:56Z", "full": "SnailSploit/Claude-Red", "stars": 12830, "todayStars": 191, "scope": "全站", "rank": 9, "category": "Agent 与工作流"}
+{"ts": "2026-12-20T18:00:56Z", "full": "1jehuang/jcode", "stars": 22954, "todayStars": 180, "scope": "全站", "rank": 5, "category": "编程助手"}
+{"ts": "2026-12-20T18:00:56Z", "full": "ardia-browser/ardia", "stars": 5062, "todayStars": 177, "scope": "Rust", "rank": 3, "category": "编程助手"}
+{"ts": "2026-12-20T18:00:56Z", "full": "yikart/AiToEarn", "stars": 30634, "todayStars": 164, "scope": "TypeScript", "rank": 13, "category": "应用与产品"}
+{"ts": "2026-12-20T18:00:56Z", "full": "ollama/ollama", "stars": 190851, "todayStars": 147, "scope": "Go", "rank": 13, "category": "编程助手"}
+{"ts": "2026-12-20T18:00:56Z", "full": "thedotmack/claude-mem", "stars": 123564, "todayStars": 146, "scope": "TypeScript", "rank": 12, "category": "编程助手"}
+{"ts": "2026-12-20T18:00:56Z", "full": "google-gemini/gemini-api-cli", "stars": 5511, "todayStars": 129, "scope": "Go", "rank": 1, "category": "编程助手"}
+{"ts": "2026-12-20T18:00:56Z", "full": "Anil-matcha/open-skydive", "stars": 4428, "todayStars": 128, "scope": "Python", "rank": 14, "category": "多模态生成"}
+{"ts": "2026-12-20T18:00:56Z", "full": "ag-ui-protocol/ag-ui", "stars": 23233, "todayStars": 91, "scope": "全站", "rank": 4, "category": "Agent 与工作流"}
+{"ts": "2026-12-20T18:00:56Z", "full": "livekit/agents", "stars": 15880, "todayStars": 85, "scope": "Python", "rank": 8, "category": "多模态生成"}
+{"ts": "2026-12-20T18:00:56Z", "full": "cube-js/cube", "stars": 21655, "todayStars": 61, "scope": "Rust", "rank": 5, "category": "应用与产品"}
+{"ts": "2026-12-20T18:00:56Z", "full": "CodebuffAI/freebuff", "stars": 14955, "todayStars": 49, "scope": "TypeScript", "rank": 9, "category": "RAG 与向量检索"}
+{"ts": "2026-12-20T18:00:56Z", "full": "PrimeIntellect-ai/prime-agent", "stars": 23234, "todayStars": 44, "scope": "Rust", "rank": 6, "category": "编程助手"}
+{"ts": "2026-12-20T18:00:56Z", "full": "Javis603/token-monitor", "stars": 4792, "todayStars": 44, "scope": "JavaScript", "rank": 3, "category": "编程助手"}
+{"ts": "2026-12-20T18:00:56Z", "full": "pascalorg/editor", "stars": 26428, "todayStars": 36, "scope": "TypeScript", "rank": 7, "category": "MCP 与工具协议"}
+{"ts": "2026-12-20T18:00:56Z", "full": "cline/cline", "stars": 72259, "todayStars": 27, "scope": "TypeScript", "rank": 11, "category": "编程助手"}
+{"ts": "2026-12-20T18:00:56Z", "full": "Armur-Ai/Pentest-Swarm-AI", "stars": 3763, "todayStars": 23, "scope": "Go", "rank": 4, "category": "模型与推理"}
+{"ts": "2026-12-20T18:00:56Z", "full": "aldinokemal/go-whatsapp-web-multidevice", "stars": 5295, "todayStars": 19, "scope": "Go", "rank": 6, "category": "MCP 与工具协议"}
+{"ts": "2026-12-20T18:00:56Z", "full": "supermemoryai/supermemory", "stars": 32264, "todayStars": 13, "scope": "TypeScript", "rank": 19, "category": "应用与产品"}
+{"ts": "2026-12-20T18:00:56Z", "full": "strelov1/freehire", "stars": 4070, "todayStars": 12, "scope": "Go", "rank": 9, "category": "MCP 与工具协议"}
+{"ts": "2026-12-20T18:00:56Z", "full": "zzet/gortex", "stars": 2988, "todayStars": 12, "scope": "Go", "rank": 5, "category": "MCP 与工具协议"}
+{"ts": "2026-12-20T18:00:56Z", "full": "NoFxAiOS/nofx", "stars": 13451, "todayStars": 9, "scope": "Go", "rank": 11, "category": "Agent 与工作流"}
+{"ts": "2026-12-20T18:00:56Z", "full": "milvus-io/milvus", "stars": 46916, "todayStars": 8, "scope": "Go", "rank": 14, "category": "RAG 与向量检索"}
+{"ts": "2026-12-20T18:00:56Z", "full": "mistralai/mistral-vibe", "stars": 5682, "todayStars": 8, "scope": "Python", "rank": 13, "category": "编程助手"}
+{"ts": "2026-12-20T18:00:56Z", "full": "assistant-ui/assistant-ui", "stars": 13696, "todayStars": 4, "scope": "TypeScript", "rank": 14, "category": "应用与产品"}
