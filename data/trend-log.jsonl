@@ -1065,3 +1065,59 @@
 {"ts": "2026-12-22T02:56:22Z", "full": "github/github-mcp-server", "stars": 35461, "todayStars": 23, "scope": "Go", "rank": 9, "category": "MCP 与工具协议"}
 {"ts": "2026-12-22T02:56:22Z", "full": "invoke-ai/InvokeAI", "stars": 29439, "todayStars": 16, "scope": "TypeScript", "rank": 10, "category": "多模态生成"}
 {"ts": "2026-12-22T02:56:22Z", "full": "apache/maka", "stars": 6116, "todayStars": 13, "scope": "Rust", "rank": 4, "category": "Agent 与工作流"}
+{"ts": "2026-12-22T10:54:02Z", "full": "NVIDIA/NOCA", "stars": 7026, "todayStars": 3282, "scope": "全站", "rank": 1, "category": "编程助手"}
+{"ts": "2026-12-22T10:54:02Z", "full": "stablyai/orca", "stars": 203727, "todayStars": 2978, "scope": "TypeScript", "rank": 21, "category": "Agent 与工作流"}
+{"ts": "2026-12-22T10:54:02Z", "full": "Leonxlnx/cinetic", "stars": 9751, "todayStars": 1926, "scope": "全站", "rank": 20, "category": "编程助手"}
+{"ts": "2026-12-22T10:54:02Z", "full": "google/GNM", "stars": 7591, "todayStars": 1839, "scope": "全站", "rank": 2, "category": "模型与推理"}
+{"ts": "2026-12-22T10:54:02Z", "full": "BaaRai/ARTEX", "stars": 49241, "todayStars": 1064, "scope": "Go", "rank": 4, "category": "RAG 与向量检索"}
+{"ts": "2026-12-22T10:54:02Z", "full": "fastrepl/anarlog", "stars": 12890, "todayStars": 793, "scope": "全站", "rank": 16, "category": "Agent 与工作流"}
+{"ts": "2026-12-22T10:54:02Z", "full": "sickn33/agentic-awesome-skills", "stars": 53946, "todayStars": 753, "scope": "全站", "rank": 6, "category": "MCP 与工具协议"}
+{"ts": "2026-12-22T10:54:02Z", "full": "NVIDIA/garak", "stars": 12216, "todayStars": 678, "scope": "全站", "rank": 8, "category": "模型与推理"}
+{"ts": "2026-12-22T10:54:02Z", "full": "affaan-m/ECC", "stars": 326563, "todayStars": 616, "scope": "JavaScript", "rank": 2, "category": "编程助手"}
+{"ts": "2026-12-22T10:54:02Z", "full": "MengTo/Skills", "stars": 12831, "todayStars": 505, "scope": "全站", "rank": 12, "category": "编程助手"}
+{"ts": "2026-12-22T10:54:02Z", "full": "HiveForensics-AI/knolo-core", "stars": 1316, "todayStars": 471, "scope": "JavaScript", "rank": 3, "category": "MCP 与工具协议"}
+{"ts": "2026-12-22T10:54:02Z", "full": "ag-ui-protocol/ag-ui", "stars": 23728, "todayStars": 450, "scope": "TypeScript", "rank": 17, "category": "Agent 与工作流"}
+{"ts": "2026-12-22T10:54:02Z", "full": "1jehuang/jcode", "stars": 23600, "todayStars": 442, "scope": "全站", "rank": 13, "category": "编程助手"}
+{"ts": "2026-12-22T10:54:02Z", "full": "nextlevelbuilder/ui-ux-pro-max-skill", "stars": 166656, "todayStars": 415, "scope": "全站", "rank": 15, "category": "编程助手"}
+{"ts": "2026-12-22T10:54:02Z", "full": "pbakaus/impeccable", "stars": 129479, "todayStars": 400, "scope": "Rust", "rank": 6, "category": "编程助手"}
+{"ts": "2026-12-22T10:54:02Z", "full": "deepseek-ai/3FS", "stars": 11878, "todayStars": 396, "scope": "全站", "rank": 3, "category": "训练与微调"}
+{"ts": "2026-12-22T10:54:02Z", "full": "kalil0321/reverse-api-engineer", "stars": 6878, "todayStars": 341, "scope": "全站", "rank": 4, "category": "编程助手"}
+{"ts": "2026-12-22T10:54:02Z", "full": "mvanhorn/last30days-skill", "stars": 86634, "todayStars": 336, "scope": "Python", "rank": 17, "category": "Agent 与工作流"}
+{"ts": "2026-12-22T10:54:02Z", "full": "HKUDS/Vibe-Trading", "stars": 42059, "todayStars": 311, "scope": "全站", "rank": 7, "category": "模型与推理"}
+{"ts": "2026-12-22T10:54:02Z", "full": "earendil-works/pi", "stars": 128256, "todayStars": 310, "scope": "全站", "rank": 17, "category": "编程助手"}
+{"ts": "2026-12-22T10:54:02Z", "full": "THU-MAIC/OpenMAIC", "stars": 48636, "todayStars": 302, "scope": "TypeScript", "rank": 14, "category": "编程助手"}
+{"ts": "2026-12-22T10:54:02Z", "full": "wheresryan22/anatomy", "stars": 32487, "todayStars": 299, "scope": "JavaScript", "rank": 5, "category": "Agent 与工作流"}
+{"ts": "2026-12-22T10:54:02Z", "full": "citrolabs/ego-lite", "stars": 29248, "todayStars": 233, "scope": "JavaScript", "rank": 9, "category": "Agent 与工作流"}
+{"ts": "2026-12-22T10:54:02Z", "full": "l0ng-ai/openidea", "stars": 16337, "todayStars": 227, "scope": "TypeScript", "rank": 11, "category": "编程助手"}
+{"ts": "2026-12-22T10:54:02Z", "full": "ardia-browser/ardia", "stars": 5469, "todayStars": 225, "scope": "Rust", "rank": 9, "category": "编程助手"}
+{"ts": "2026-12-22T10:54:02Z", "full": "usestrix/strix", "stars": 81631, "todayStars": 206, "scope": "Python", "rank": 19, "category": "应用与产品"}
+{"ts": "2026-12-22T10:54:02Z", "full": "colbymchenry/codegraph", "stars": 80814, "todayStars": 200, "scope": "TypeScript", "rank": 19, "category": "编程助手"}
+{"ts": "2026-12-22T10:54:02Z", "full": "pascalorg/editor", "stars": 26663, "todayStars": 181, "scope": "TypeScript", "rank": 13, "category": "MCP 与工具协议"}
+{"ts": "2026-12-22T10:54:02Z", "full": "anthropics/claude-code", "stars": 160089, "todayStars": 175, "scope": "TypeScript", "rank": 15, "category": "编程助手"}
+{"ts": "2026-12-22T10:54:02Z", "full": "K-Dense-AI/scientific-agent-skills", "stars": 61330, "todayStars": 154, "scope": "Python", "rank": 20, "category": "编程助手"}
+{"ts": "2026-12-22T10:54:02Z", "full": "ZhuLinsen/daily_stock_analysis", "stars": 78494, "todayStars": 137, "scope": "Python", "rank": 12, "category": "模型与推理"}
+{"ts": "2026-12-22T10:54:02Z", "full": "MDX-Tom/gpt-instruct", "stars": 13017, "todayStars": 126, "scope": "Python", "rank": 18, "category": "模型与推理"}
+{"ts": "2026-12-22T10:54:02Z", "full": "can1357/oh-my-pi", "stars": 41751, "todayStars": 123, "scope": "TypeScript", "rank": 20, "category": "模型与推理"}
+{"ts": "2026-12-22T10:54:02Z", "full": "vercel-labs/skills", "stars": 44619, "todayStars": 117, "scope": "TypeScript", "rank": 10, "category": "Agent 与工作流"}
+{"ts": "2026-12-22T10:54:02Z", "full": "Jakubantalik/transitions.dev", "stars": 7195, "todayStars": 110, "scope": "全站", "rank": 18, "category": "Agent 与工作流"}
+{"ts": "2026-12-22T10:54:02Z", "full": "google/skills", "stars": 26518, "todayStars": 109, "scope": "全站", "rank": 5, "category": "Agent 与工作流"}
+{"ts": "2026-12-22T10:54:02Z", "full": "sirkirby/unifi-mcp", "stars": 1434, "todayStars": 105, "scope": "Python", "rank": 11, "category": "MCP 与工具协议"}
+{"ts": "2026-12-22T10:54:02Z", "full": "elie222/rakazo", "stars": 12364, "todayStars": 102, "scope": "TypeScript", "rank": 8, "category": "RAG 与向量检索"}
+{"ts": "2026-12-22T10:54:02Z", "full": "Wei-Shaw/sub2api", "stars": 47934, "todayStars": 88, "scope": "Go", "rank": 14, "category": "应用与产品"}
+{"ts": "2026-12-22T10:54:02Z", "full": "QuantumNous/new-api", "stars": 53985, "todayStars": 84, "scope": "Go", "rank": 6, "category": "模型与推理"}
+{"ts": "2026-12-22T10:54:02Z", "full": "brijr/gui", "stars": 767, "todayStars": 81, "scope": "TypeScript", "rank": 18, "category": "Agent 与工作流"}
+{"ts": "2026-12-22T10:54:02Z", "full": "QwenLM/Qwen3-TTS", "stars": 15349, "todayStars": 79, "scope": "Python", "rank": 15, "category": "多模态生成"}
+{"ts": "2026-12-22T10:54:02Z", "full": "lcy362/agnes-video-generator", "stars": 1284, "todayStars": 73, "scope": "Python", "rank": 16, "category": "多模态生成"}
+{"ts": "2026-12-22T10:54:02Z", "full": "bohr109/cs329z-learning-notes", "stars": 805, "todayStars": 66, "scope": "JavaScript", "rank": 7, "category": "编程助手"}
+{"ts": "2026-12-22T10:54:02Z", "full": "Tencent/WeKnora", "stars": 39828, "todayStars": 61, "scope": "Go", "rank": 5, "category": "应用与产品"}
+{"ts": "2026-12-22T10:54:02Z", "full": "ZSeven-W/op-studio", "stars": 7839, "todayStars": 59, "scope": "Rust", "rank": 5, "category": "MCP 与工具协议"}
+{"ts": "2026-12-22T10:54:02Z", "full": "router-for-me/CLIProxyAPI", "stars": 61124, "todayStars": 57, "scope": "Go", "rank": 8, "category": "模型与推理"}
+{"ts": "2026-12-22T10:54:02Z", "full": "alibaba/open-code-review", "stars": 59791, "todayStars": 55, "scope": "全站", "rank": 10, "category": "模型与推理"}
+{"ts": "2026-12-22T10:54:02Z", "full": "sansan0/TrendRadar", "stars": 64636, "todayStars": 53, "scope": "TypeScript", "rank": 12, "category": "MCP 与工具协议"}
+{"ts": "2026-12-22T10:54:02Z", "full": "tianma-if/edgeever", "stars": 4590, "todayStars": 50, "scope": "TypeScript", "rank": 7, "category": "MCP 与工具协议"}
+{"ts": "2026-12-22T10:54:02Z", "full": "chatfire-AI/huobao-drama", "stars": 18596, "todayStars": 28, "scope": "TypeScript", "rank": 9, "category": "多模态生成"}
+{"ts": "2026-12-22T10:54:02Z", "full": "openai/codex-plugin-cc", "stars": 36102, "todayStars": 25, "scope": "JavaScript", "rank": 4, "category": "应用与产品"}
+{"ts": "2026-12-22T10:54:02Z", "full": "crowdsecurity/crowdsec", "stars": 16233, "todayStars": 20, "scope": "Go", "rank": 13, "category": "Agent 与工作流"}
+{"ts": "2026-12-22T10:54:02Z", "full": "aoci-spec/aoci-code", "stars": 3391, "todayStars": 17, "scope": "Go", "rank": 7, "category": "MCP 与工具协议"}
+{"ts": "2026-12-22T10:54:02Z", "full": "NVIDIA/hyperflare-inference", "stars": 1062, "todayStars": 14, "scope": "Rust", "rank": 16, "category": "应用与产品"}
+{"ts": "2026-12-22T10:54:02Z", "full": "NVIDIA/TensorRT-LLM", "stars": 15334, "todayStars": 10, "scope": "Python", "rank": 13, "category": "编程助手"}
