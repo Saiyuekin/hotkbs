@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T05:00:55Z",
-  "rounds": 33,
+  "generatedAt": "2026-12-23T12:48:52Z",
+  "rounds": 34,
   "trackedProjects": 239,
   "items": [
     {
@@ -8,33 +8,33 @@
       "name": "ardia",
       "owner": "ardia-browser",
       "url": "https://github.com/ardia-browser/ardia",
-      "appearances": 28,
-      "totalTodayStars": 4979,
+      "appearances": 29,
+      "totalTodayStars": 5252,
       "peakTodayStars": 296,
       "firstSeen": "2026-12-16T16:25:39Z",
-      "lastSeen": "2026-12-23T05:00:55Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
       "scopes": [
         "Rust"
       ],
       "category": "编程助手",
-      "latestStars": 5675
+      "latestStars": 5733
     },
     {
       "full": "Leonxlnx/cinetic",
       "name": "cinetic",
       "owner": "Leonxlnx",
       "url": "https://github.com/Leonxlnx/cinetic",
-      "appearances": 24,
-      "totalTodayStars": 31469,
+      "appearances": 25,
+      "totalTodayStars": 32756,
       "peakTodayStars": 1949,
       "firstSeen": "2026-12-17T17:24:45Z",
-      "lastSeen": "2026-12-23T05:00:55Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
       "scopes": [
         "TypeScript",
         "全站"
       ],
       "category": "编程助手",
-      "latestStars": 10668
+      "latestStars": 11099
     },
     {
       "full": "openai/plugins",
@@ -58,33 +58,50 @@
       "name": "anarlog",
       "owner": "fastrepl",
       "url": "https://github.com/fastrepl/anarlog",
-      "appearances": 20,
-      "totalTodayStars": 10769,
+      "appearances": 21,
+      "totalTodayStars": 11417,
       "peakTodayStars": 803,
       "firstSeen": "2026-12-18T14:30:04Z",
-      "lastSeen": "2026-12-23T05:00:55Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
       "scopes": [
         "全站"
       ],
       "category": "Agent 与工作流",
-      "latestStars": 13361
+      "latestStars": 13567
     },
     {
       "full": "HKUDS/Vibe-Trading",
       "name": "Vibe-Trading",
       "owner": "HKUDS",
       "url": "https://github.com/HKUDS/Vibe-Trading",
-      "appearances": 20,
-      "totalTodayStars": 7313,
+      "appearances": 21,
+      "totalTodayStars": 8057,
       "peakTodayStars": 838,
       "firstSeen": "2026-12-18T14:30:04Z",
-      "lastSeen": "2026-12-23T05:00:55Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
       "scopes": [
         "Python",
         "全站"
       ],
       "category": "模型与推理",
-      "latestStars": 42572
+      "latestStars": 42842
+    },
+    {
+      "full": "HiveForensics-AI/knolo-core",
+      "name": "knolo-core",
+      "owner": "HiveForensics-AI",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "appearances": 19,
+      "totalTodayStars": 4261,
+      "peakTodayStars": 471,
+      "firstSeen": "2026-12-18T01:04:05Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
+      "scopes": [
+        "JavaScript",
+        "全站"
+      ],
+      "category": "MCP 与工具协议",
+      "latestStars": 1367
     },
     {
       "full": "mattpocock/skills",
@@ -103,21 +120,20 @@
       "latestStars": 353263
     },
     {
-      "full": "HiveForensics-AI/knolo-core",
-      "name": "knolo-core",
-      "owner": "HiveForensics-AI",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "appearances": 18,
-      "totalTodayStars": 4037,
-      "peakTodayStars": 471,
-      "firstSeen": "2026-12-18T01:04:05Z",
-      "lastSeen": "2026-12-23T05:00:55Z",
+      "full": "google/GNM",
+      "name": "GNM",
+      "owner": "google",
+      "url": "https://github.com/google/GNM",
+      "appearances": 17,
+      "totalTodayStars": 21953,
+      "peakTodayStars": 2312,
+      "firstSeen": "2026-12-19T13:40:48Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
       "scopes": [
-        "JavaScript",
         "全站"
       ],
-      "category": "MCP 与工具协议",
-      "latestStars": 1355
+      "category": "模型与推理",
+      "latestStars": 8712
     },
     {
       "full": "google-gemini/gemini-skills",
@@ -169,86 +185,86 @@
       "latestStars": 30670
     },
     {
-      "full": "google/GNM",
-      "name": "GNM",
-      "owner": "google",
-      "url": "https://github.com/google/GNM",
-      "appearances": 16,
-      "totalTodayStars": 20894,
-      "peakTodayStars": 2312,
-      "firstSeen": "2026-12-19T13:40:48Z",
-      "lastSeen": "2026-12-23T05:00:55Z",
-      "scopes": [
-        "全站"
-      ],
-      "category": "模型与推理",
-      "latestStars": 8403
-    },
-    {
       "full": "ag-ui-protocol/ag-ui",
       "name": "ag-ui",
       "owner": "ag-ui-protocol",
       "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "appearances": 16,
-      "totalTodayStars": 2590,
+      "appearances": 17,
+      "totalTodayStars": 2697,
       "peakTodayStars": 478,
       "firstSeen": "2026-12-19T13:40:48Z",
-      "lastSeen": "2026-12-23T05:00:55Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
       "scopes": [
         "TypeScript",
         "全站"
       ],
       "category": "Agent 与工作流",
-      "latestStars": 23793
+      "latestStars": 23825
     },
     {
       "full": "pascalorg/editor",
       "name": "editor",
       "owner": "pascalorg",
       "url": "https://github.com/pascalorg/editor",
-      "appearances": 16,
-      "totalTodayStars": 1300,
+      "appearances": 17,
+      "totalTodayStars": 1395,
       "peakTodayStars": 181,
       "firstSeen": "2026-12-19T13:40:48Z",
-      "lastSeen": "2026-12-23T05:00:55Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
       "scopes": [
         "TypeScript"
       ],
       "category": "MCP 与工具协议",
-      "latestStars": 26749
+      "latestStars": 26778
     },
     {
       "full": "Wei-Shaw/sub2api",
       "name": "sub2api",
       "owner": "Wei-Shaw",
       "url": "https://github.com/Wei-Shaw/sub2api",
-      "appearances": 14,
-      "totalTodayStars": 1195,
+      "appearances": 15,
+      "totalTodayStars": 1291,
       "peakTodayStars": 104,
       "firstSeen": "2026-12-13T23:18:29Z",
-      "lastSeen": "2026-12-23T05:00:55Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
       "scopes": [
         "Go"
       ],
       "category": "应用与产品",
-      "latestStars": 47978
+      "latestStars": 48000
     },
     {
       "full": "BaaRai/ARTEX",
       "name": "ARTEX",
       "owner": "BaaRai",
       "url": "https://github.com/BaaRai/ARTEX",
-      "appearances": 13,
-      "totalTodayStars": 15328,
+      "appearances": 14,
+      "totalTodayStars": 16404,
       "peakTodayStars": 1303,
       "firstSeen": "2026-12-13T06:47:31Z",
-      "lastSeen": "2026-12-23T05:00:55Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
       "scopes": [
         "Go",
         "全站"
       ],
       "category": "RAG 与向量检索",
-      "latestStars": 50011
+      "latestStars": 50363
+    },
+    {
+      "full": "sickn33/agentic-awesome-skills",
+      "name": "agentic-awesome-skills",
+      "owner": "sickn33",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "appearances": 14,
+      "totalTodayStars": 6508,
+      "peakTodayStars": 828,
+      "firstSeen": "2026-12-19T13:40:48Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
+      "scopes": [
+        "全站"
+      ],
+      "category": "MCP 与工具协议",
+      "latestStars": 54530
     },
     {
       "full": "0x4m4/hexstrike-ai",
@@ -266,22 +282,6 @@
       ],
       "category": "MCP 与工具协议",
       "latestStars": 16164
-    },
-    {
-      "full": "sickn33/agentic-awesome-skills",
-      "name": "agentic-awesome-skills",
-      "owner": "sickn33",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "appearances": 13,
-      "totalTodayStars": 5969,
-      "peakTodayStars": 828,
-      "firstSeen": "2026-12-19T13:40:48Z",
-      "lastSeen": "2026-12-23T05:00:55Z",
-      "scopes": [
-        "全站"
-      ],
-      "category": "MCP 与工具协议",
-      "latestStars": 54296
     },
     {
       "full": "NVIDIA/physicsnemo",
@@ -334,6 +334,56 @@
       "latestStars": 73772
     },
     {
+      "full": "affaan-m/ECC",
+      "name": "ECC",
+      "owner": "affaan-m",
+      "url": "https://github.com/affaan-m/ECC",
+      "appearances": 12,
+      "totalTodayStars": 7373,
+      "peakTodayStars": 666,
+      "firstSeen": "2026-12-20T13:53:35Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
+      "scopes": [
+        "JavaScript",
+        "全站"
+      ],
+      "category": "编程助手",
+      "latestStars": 327196
+    },
+    {
+      "full": "pbakaus/impeccable",
+      "name": "impeccable",
+      "owner": "pbakaus",
+      "url": "https://github.com/pbakaus/impeccable",
+      "appearances": 12,
+      "totalTodayStars": 5152,
+      "peakTodayStars": 482,
+      "firstSeen": "2026-12-18T14:30:04Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
+      "scopes": [
+        "Rust"
+      ],
+      "category": "编程助手",
+      "latestStars": 129982
+    },
+    {
+      "full": "1jehuang/jcode",
+      "name": "jcode",
+      "owner": "1jehuang",
+      "url": "https://github.com/1jehuang/jcode",
+      "appearances": 12,
+      "totalTodayStars": 3519,
+      "peakTodayStars": 454,
+      "firstSeen": "2026-12-20T13:53:35Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
+      "scopes": [
+        "Rust",
+        "全站"
+      ],
+      "category": "编程助手",
+      "latestStars": 23863
+    },
+    {
       "full": "CodebuffAI/freebuff",
       "name": "freebuff",
       "owner": "CodebuffAI",
@@ -348,56 +398,6 @@
       ],
       "category": "RAG 与向量检索",
       "latestStars": 15021
-    },
-    {
-      "full": "affaan-m/ECC",
-      "name": "ECC",
-      "owner": "affaan-m",
-      "url": "https://github.com/affaan-m/ECC",
-      "appearances": 11,
-      "totalTodayStars": 6780,
-      "peakTodayStars": 666,
-      "firstSeen": "2026-12-20T13:53:35Z",
-      "lastSeen": "2026-12-23T05:00:55Z",
-      "scopes": [
-        "JavaScript",
-        "全站"
-      ],
-      "category": "编程助手",
-      "latestStars": 327004
-    },
-    {
-      "full": "pbakaus/impeccable",
-      "name": "impeccable",
-      "owner": "pbakaus",
-      "url": "https://github.com/pbakaus/impeccable",
-      "appearances": 11,
-      "totalTodayStars": 4684,
-      "peakTodayStars": 482,
-      "firstSeen": "2026-12-18T14:30:04Z",
-      "lastSeen": "2026-12-23T05:00:55Z",
-      "scopes": [
-        "Rust"
-      ],
-      "category": "编程助手",
-      "latestStars": 129822
-    },
-    {
-      "full": "1jehuang/jcode",
-      "name": "jcode",
-      "owner": "1jehuang",
-      "url": "https://github.com/1jehuang/jcode",
-      "appearances": 11,
-      "totalTodayStars": 3250,
-      "peakTodayStars": 454,
-      "firstSeen": "2026-12-20T13:53:35Z",
-      "lastSeen": "2026-12-23T05:00:55Z",
-      "scopes": [
-        "Rust",
-        "全站"
-      ],
-      "category": "编程助手",
-      "latestStars": 23790
     },
     {
       "full": "addyosmani/agent-skills",
@@ -448,6 +448,22 @@
       "latestStars": 36578
     },
     {
+      "full": "QuantumNous/new-api",
+      "name": "new-api",
+      "owner": "QuantumNous",
+      "url": "https://github.com/QuantumNous/new-api",
+      "appearances": 11,
+      "totalTodayStars": 720,
+      "peakTodayStars": 92,
+      "firstSeen": "2026-12-13T06:47:31Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
+      "scopes": [
+        "Go"
+      ],
+      "category": "模型与推理",
+      "latestStars": 54076
+    },
+    {
       "full": "tashfeenahmed/freellmapi",
       "name": "freellmapi",
       "owner": "tashfeenahmed",
@@ -481,22 +497,6 @@
       "latestStars": 7766
     },
     {
-      "full": "QuantumNous/new-api",
-      "name": "new-api",
-      "owner": "QuantumNous",
-      "url": "https://github.com/QuantumNous/new-api",
-      "appearances": 10,
-      "totalTodayStars": 628,
-      "peakTodayStars": 92,
-      "firstSeen": "2026-12-13T06:47:31Z",
-      "lastSeen": "2026-12-23T05:00:55Z",
-      "scopes": [
-        "Go"
-      ],
-      "category": "模型与推理",
-      "latestStars": 54037
-    },
-    {
       "full": "mudler/LocalAI",
       "name": "LocalAI",
       "owner": "mudler",
@@ -511,6 +511,22 @@
       ],
       "category": "多模态生成",
       "latestStars": 51059
+    },
+    {
+      "full": "stablyai/orca",
+      "name": "orca",
+      "owner": "stablyai",
+      "url": "https://github.com/stablyai/orca",
+      "appearances": 9,
+      "totalTodayStars": 26048,
+      "peakTodayStars": 2978,
+      "firstSeen": "2026-12-18T14:30:04Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
+      "scopes": [
+        "TypeScript"
+      ],
+      "category": "Agent 与工作流",
+      "latestStars": 206862
     },
     {
       "full": "BitterSecurity/Decepticon",
@@ -594,6 +610,22 @@
       "latestStars": 234595
     },
     {
+      "full": "anthropics/claude-code",
+      "name": "claude-code",
+      "owner": "anthropics",
+      "url": "https://github.com/anthropics/claude-code",
+      "appearances": 9,
+      "totalTodayStars": 1332,
+      "peakTodayStars": 175,
+      "firstSeen": "2026-12-13T06:47:31Z",
+      "lastSeen": "2026-12-23T12:48:52Z",
+      "scopes": [
+        "TypeScript"
+      ],
+      "category": "编程助手",
+      "latestStars": 160201
+    },
+    {
       "full": "antirez/ds4",
       "name": "ds4",
       "owner": "antirez",
@@ -624,38 +656,6 @@
       ],
       "category": "模型与推理",
       "latestStars": 3769
-    },
-    {
-      "full": "Javis603/token-monitor",
-      "name": "token-monitor",
-      "owner": "Javis603",
-      "url": "https://github.com/Javis603/token-monitor",
-      "appearances": 9,
-      "totalTodayStars": 592,
-      "peakTodayStars": 79,
-      "firstSeen": "2026-12-19T13:40:48Z",
-      "lastSeen": "2026-12-21T02:53:54Z",
-      "scopes": [
-        "JavaScript"
-      ],
-      "category": "编程助手",
-      "latestStars": 4808
-    },
-    {
-      "full": "seaweedfs/seaweedfs",
-      "name": "seaweedfs",
-      "owner": "seaweedfs",
-      "url": "https://github.com/seaweedfs/seaweedfs",
-      "appearances": 9,
-      "totalTodayStars": 193,
-      "peakTodayStars": 25,
-      "firstSeen": "2026-12-17T17:24:45Z",
-      "lastSeen": "2026-12-20T07:16:57Z",
-      "scopes": [
-        "Go"
-      ],
-      "category": "RAG 与向量检索",
-      "latestStars": 36687
     }
   ]
 }
