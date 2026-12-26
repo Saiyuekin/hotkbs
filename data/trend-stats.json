@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T22:32:01Z",
-  "rounds": 44,
-  "trackedProjects": 298,
+  "generatedAt": "2026-12-26T03:37:25Z",
+  "rounds": 45,
+  "trackedProjects": 299,
   "items": [
     {
       "full": "ardia-browser/ardia",
@@ -75,17 +75,17 @@
       "name": "ECC",
       "owner": "affaan-m",
       "url": "https://github.com/affaan-m/ECC",
-      "appearances": 22,
-      "totalTodayStars": 14079,
+      "appearances": 23,
+      "totalTodayStars": 14989,
       "peakTodayStars": 943,
       "firstSeen": "2026-12-20T13:53:35Z",
-      "lastSeen": "2026-12-25T22:32:01Z",
+      "lastSeen": "2026-12-26T03:37:25Z",
       "scopes": [
         "JavaScript",
         "全站"
       ],
       "category": "编程助手",
-      "latestStars": 328870
+      "latestStars": 329017
     },
     {
       "full": "openai/plugins",
@@ -105,6 +105,22 @@
       "latestStars": 12317
     },
     {
+      "full": "yetone/magpie",
+      "name": "magpie",
+      "owner": "yetone",
+      "url": "https://github.com/yetone/magpie",
+      "appearances": 21,
+      "totalTodayStars": 7439,
+      "peakTodayStars": 407,
+      "firstSeen": "2026-12-16T16:25:39Z",
+      "lastSeen": "2026-12-26T03:37:25Z",
+      "scopes": [
+        "Go"
+      ],
+      "category": "编程助手",
+      "latestStars": 52335
+    },
+    {
       "full": "google/GNM",
       "name": "GNM",
       "owner": "google",
@@ -122,20 +138,21 @@
       "latestStars": 9056
     },
     {
-      "full": "yetone/magpie",
-      "name": "magpie",
-      "owner": "yetone",
-      "url": "https://github.com/yetone/magpie",
+      "full": "kalil0321/reverse-api-engineer",
+      "name": "reverse-api-engineer",
+      "owner": "kalil0321",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
       "appearances": 20,
-      "totalTodayStars": 7095,
-      "peakTodayStars": 407,
-      "firstSeen": "2026-12-16T16:25:39Z",
-      "lastSeen": "2026-12-25T22:32:01Z",
+      "totalTodayStars": 14570,
+      "peakTodayStars": 1522,
+      "firstSeen": "2026-12-20T13:53:35Z",
+      "lastSeen": "2026-12-26T03:37:25Z",
       "scopes": [
-        "Go"
+        "Python",
+        "全站"
       ],
       "category": "编程助手",
-      "latestStars": 52282
+      "latestStars": 11695
     },
     {
       "full": "HiveForensics-AI/knolo-core",
@@ -155,21 +172,21 @@
       "latestStars": 1375
     },
     {
-      "full": "kalil0321/reverse-api-engineer",
-      "name": "reverse-api-engineer",
-      "owner": "kalil0321",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "appearances": 19,
-      "totalTodayStars": 13066,
-      "peakTodayStars": 1522,
-      "firstSeen": "2026-12-20T13:53:35Z",
-      "lastSeen": "2026-12-25T22:32:01Z",
+      "full": "stablyai/orca",
+      "name": "orca",
+      "owner": "stablyai",
+      "url": "https://github.com/stablyai/orca",
+      "appearances": 18,
+      "totalTodayStars": 52914,
+      "peakTodayStars": 3035,
+      "firstSeen": "2026-12-18T14:30:04Z",
+      "lastSeen": "2026-12-26T03:37:25Z",
       "scopes": [
-        "Python",
+        "TypeScript",
         "全站"
       ],
-      "category": "编程助手",
-      "latestStars": 11411
+      "category": "Agent 与工作流",
+      "latestStars": 213635
     },
     {
       "full": "mattpocock/skills",
@@ -221,23 +238,6 @@
       "latestStars": 26796
     },
     {
-      "full": "stablyai/orca",
-      "name": "orca",
-      "owner": "stablyai",
-      "url": "https://github.com/stablyai/orca",
-      "appearances": 17,
-      "totalTodayStars": 50089,
-      "peakTodayStars": 3035,
-      "firstSeen": "2026-12-18T14:30:04Z",
-      "lastSeen": "2026-12-25T22:32:01Z",
-      "scopes": [
-        "TypeScript",
-        "全站"
-      ],
-      "category": "Agent 与工作流",
-      "latestStars": 213279
-    },
-    {
       "full": "google-gemini/gemini-skills",
       "name": "gemini-skills",
       "owner": "google-gemini",
@@ -287,6 +287,39 @@
       "latestStars": 30670
     },
     {
+      "full": "google/skills",
+      "name": "skills",
+      "owner": "google",
+      "url": "https://github.com/google/skills",
+      "appearances": 17,
+      "totalTodayStars": 4920,
+      "peakTodayStars": 441,
+      "firstSeen": "2026-12-13T06:47:31Z",
+      "lastSeen": "2026-12-26T03:37:25Z",
+      "scopes": [
+        "Python",
+        "全站"
+      ],
+      "category": "Agent 与工作流",
+      "latestStars": 27672
+    },
+    {
+      "full": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "appearances": 16,
+      "totalTodayStars": 18864,
+      "peakTodayStars": 1963,
+      "firstSeen": "2026-12-22T10:54:02Z",
+      "lastSeen": "2026-12-26T03:37:25Z",
+      "scopes": [
+        "全站"
+      ],
+      "category": "编程助手",
+      "latestStars": 171915
+    },
+    {
       "full": "sickn33/agentic-awesome-skills",
       "name": "agentic-awesome-skills",
       "owner": "sickn33",
@@ -304,21 +337,38 @@
       "latestStars": 54730
     },
     {
-      "full": "google/skills",
-      "name": "skills",
-      "owner": "google",
-      "url": "https://github.com/google/skills",
+      "full": "earendil-works/pi",
+      "name": "pi",
+      "owner": "earendil-works",
+      "url": "https://github.com/earendil-works/pi",
       "appearances": 16,
-      "totalTodayStars": 4566,
-      "peakTodayStars": 441,
-      "firstSeen": "2026-12-13T06:47:31Z",
-      "lastSeen": "2026-12-25T22:32:01Z",
+      "totalTodayStars": 6930,
+      "peakTodayStars": 534,
+      "firstSeen": "2026-12-22T10:54:02Z",
+      "lastSeen": "2026-12-26T03:37:25Z",
       "scopes": [
-        "Python",
+        "TypeScript",
         "全站"
       ],
-      "category": "Agent 与工作流",
-      "latestStars": 27658
+      "category": "编程助手",
+      "latestStars": 129714
+    },
+    {
+      "full": "alibaba/open-code-review",
+      "name": "open-code-review",
+      "owner": "alibaba",
+      "url": "https://github.com/alibaba/open-code-review",
+      "appearances": 16,
+      "totalTodayStars": 5468,
+      "peakTodayStars": 469,
+      "firstSeen": "2026-12-22T10:54:02Z",
+      "lastSeen": "2026-12-26T03:37:25Z",
+      "scopes": [
+        "Go",
+        "全站"
+      ],
+      "category": "模型与推理",
+      "latestStars": 61316
     },
     {
       "full": "anthropics/claude-code",
@@ -403,56 +453,6 @@
       "latestStars": 50652
     },
     {
-      "full": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "name": "ui-ux-pro-max-skill",
-      "owner": "nextlevelbuilder",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "appearances": 15,
-      "totalTodayStars": 16902,
-      "peakTodayStars": 1963,
-      "firstSeen": "2026-12-22T10:54:02Z",
-      "lastSeen": "2026-12-25T22:32:01Z",
-      "scopes": [
-        "全站"
-      ],
-      "category": "编程助手",
-      "latestStars": 171665
-    },
-    {
-      "full": "earendil-works/pi",
-      "name": "pi",
-      "owner": "earendil-works",
-      "url": "https://github.com/earendil-works/pi",
-      "appearances": 15,
-      "totalTodayStars": 6517,
-      "peakTodayStars": 534,
-      "firstSeen": "2026-12-22T10:54:02Z",
-      "lastSeen": "2026-12-25T22:32:01Z",
-      "scopes": [
-        "TypeScript",
-        "全站"
-      ],
-      "category": "编程助手",
-      "latestStars": 129673
-    },
-    {
-      "full": "alibaba/open-code-review",
-      "name": "open-code-review",
-      "owner": "alibaba",
-      "url": "https://github.com/alibaba/open-code-review",
-      "appearances": 15,
-      "totalTodayStars": 4999,
-      "peakTodayStars": 455,
-      "firstSeen": "2026-12-22T10:54:02Z",
-      "lastSeen": "2026-12-25T22:32:01Z",
-      "scopes": [
-        "Go",
-        "全站"
-      ],
-      "category": "模型与推理",
-      "latestStars": 61244
-    },
-    {
       "full": "1jehuang/jcode",
       "name": "jcode",
       "owner": "1jehuang",
@@ -484,6 +484,38 @@
       ],
       "category": "编程助手",
       "latestStars": 126644
+    },
+    {
+      "full": "ZSeven-W/op-studio",
+      "name": "op-studio",
+      "owner": "ZSeven-W",
+      "url": "https://github.com/ZSeven-W/op-studio",
+      "appearances": 14,
+      "totalTodayStars": 924,
+      "peakTodayStars": 91,
+      "firstSeen": "2026-12-22T10:54:02Z",
+      "lastSeen": "2026-12-26T03:37:25Z",
+      "scopes": [
+        "Rust"
+      ],
+      "category": "MCP 与工具协议",
+      "latestStars": 8059
+    },
+    {
+      "full": "Tencent/WeKnora",
+      "name": "WeKnora",
+      "owner": "Tencent",
+      "url": "https://github.com/Tencent/WeKnora",
+      "appearances": 14,
+      "totalTodayStars": 788,
+      "peakTodayStars": 74,
+      "firstSeen": "2026-12-18T14:30:04Z",
+      "lastSeen": "2026-12-26T03:37:25Z",
+      "scopes": [
+        "Go"
+      ],
+      "category": "应用与产品",
+      "latestStars": 40044
     },
     {
       "full": "0x4m4/hexstrike-ai",
@@ -520,36 +552,20 @@
       "latestStars": 4335
     },
     {
-      "full": "ZSeven-W/op-studio",
-      "name": "op-studio",
-      "owner": "ZSeven-W",
-      "url": "https://github.com/ZSeven-W/op-studio",
+      "full": "awslabs/aidlc-workflows",
+      "name": "aidlc-workflows",
+      "owner": "awslabs",
+      "url": "https://github.com/awslabs/aidlc-workflows",
       "appearances": 13,
-      "totalTodayStars": 865,
-      "peakTodayStars": 91,
-      "firstSeen": "2026-12-22T10:54:02Z",
-      "lastSeen": "2026-12-25T22:32:01Z",
+      "totalTodayStars": 2604,
+      "peakTodayStars": 447,
+      "firstSeen": "2026-12-13T06:47:31Z",
+      "lastSeen": "2026-12-26T03:37:25Z",
       "scopes": [
-        "Rust"
+        "TypeScript"
       ],
-      "category": "MCP 与工具协议",
-      "latestStars": 8055
-    },
-    {
-      "full": "Tencent/WeKnora",
-      "name": "WeKnora",
-      "owner": "Tencent",
-      "url": "https://github.com/Tencent/WeKnora",
-      "appearances": 13,
-      "totalTodayStars": 740,
-      "peakTodayStars": 74,
-      "firstSeen": "2026-12-18T14:30:04Z",
-      "lastSeen": "2026-12-25T22:32:01Z",
-      "scopes": [
-        "Go"
-      ],
-      "category": "应用与产品",
-      "latestStars": 40036
+      "category": "编程助手",
+      "latestStars": 7451
     },
     {
       "full": "heygen-com/hyperframes",
@@ -585,22 +601,6 @@
       "latestStars": 73772
     },
     {
-      "full": "awslabs/aidlc-workflows",
-      "name": "aidlc-workflows",
-      "owner": "awslabs",
-      "url": "https://github.com/awslabs/aidlc-workflows",
-      "appearances": 12,
-      "totalTodayStars": 2490,
-      "peakTodayStars": 447,
-      "firstSeen": "2026-12-13T06:47:31Z",
-      "lastSeen": "2026-12-25T22:32:01Z",
-      "scopes": [
-        "TypeScript"
-      ],
-      "category": "编程助手",
-      "latestStars": 7425
-    },
-    {
       "full": "Shubhamsaboo/awesome-llm-apps",
       "name": "awesome-llm-apps",
       "owner": "Shubhamsaboo",
@@ -617,6 +617,39 @@
       "latestStars": 149294
     },
     {
+      "full": "BerriAI/litellm",
+      "name": "litellm",
+      "owner": "BerriAI",
+      "url": "https://github.com/BerriAI/litellm",
+      "appearances": 12,
+      "totalTodayStars": 1515,
+      "peakTodayStars": 271,
+      "firstSeen": "2026-12-18T14:30:04Z",
+      "lastSeen": "2026-12-26T03:37:25Z",
+      "scopes": [
+        "Python",
+        "全站"
+      ],
+      "category": "模型与推理",
+      "latestStars": 66083
+    },
+    {
+      "full": "router-for-me/CLIProxyAPI",
+      "name": "CLIProxyAPI",
+      "owner": "router-for-me",
+      "url": "https://github.com/router-for-me/CLIProxyAPI",
+      "appearances": 12,
+      "totalTodayStars": 763,
+      "peakTodayStars": 77,
+      "firstSeen": "2026-12-13T06:47:31Z",
+      "lastSeen": "2026-12-26T03:37:25Z",
+      "scopes": [
+        "Go"
+      ],
+      "category": "模型与推理",
+      "latestStars": 61314
+    },
+    {
       "full": "CodebuffAI/freebuff",
       "name": "freebuff",
       "owner": "CodebuffAI",
@@ -631,38 +664,6 @@
       ],
       "category": "RAG 与向量检索",
       "latestStars": 15021
-    },
-    {
-      "full": "mudler/LocalAI",
-      "name": "LocalAI",
-      "owner": "mudler",
-      "url": "https://github.com/mudler/LocalAI",
-      "appearances": 12,
-      "totalTodayStars": 381,
-      "peakTodayStars": 50,
-      "firstSeen": "2026-12-14T11:16:54Z",
-      "lastSeen": "2026-12-24T03:53:57Z",
-      "scopes": [
-        "Go"
-      ],
-      "category": "多模态生成",
-      "latestStars": 51109
-    },
-    {
-      "full": "ollama/ollama",
-      "name": "ollama",
-      "owner": "ollama",
-      "url": "https://github.com/ollama/ollama",
-      "appearances": 11,
-      "totalTodayStars": 1524,
-      "peakTodayStars": 147,
-      "firstSeen": "2026-12-20T13:53:35Z",
-      "lastSeen": "2026-12-25T03:39:58Z",
-      "scopes": [
-        "Go"
-      ],
-      "category": "编程助手",
-      "latestStars": 191308
     }
   ]
 }
