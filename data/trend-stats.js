@@ -1,7 +1,7 @@
 window.TREND_STATS = {
-  "generatedAt": "2026-12-27T07:55:39Z",
-  "rounds": 50,
-  "trackedProjects": 313,
+  "generatedAt": "2026-12-27T14:55:44Z",
+  "rounds": 51,
+  "trackedProjects": 326,
   "items": [
     {
       "full": "ardia-browser/ardia",
@@ -24,17 +24,17 @@ window.TREND_STATS = {
       "name": "ECC",
       "owner": "affaan-m",
       "url": "https://github.com/affaan-m/ECC",
-      "appearances": 28,
-      "totalTodayStars": 19543,
+      "appearances": 29,
+      "totalTodayStars": 20452,
       "peakTodayStars": 943,
       "firstSeen": "2026-12-20T13:53:35Z",
-      "lastSeen": "2026-12-27T07:55:39Z",
+      "lastSeen": "2026-12-27T14:55:44Z",
       "scopes": [
         "JavaScript",
         "全站"
       ],
       "category": "编程助手",
-      "latestStars": 329928
+      "latestStars": 330158
     },
     {
       "full": "fastrepl/anarlog",
@@ -71,6 +71,23 @@ window.TREND_STATS = {
       "latestStars": 11422
     },
     {
+      "full": "kalil0321/reverse-api-engineer",
+      "name": "reverse-api-engineer",
+      "owner": "kalil0321",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "appearances": 26,
+      "totalTodayStars": 22984,
+      "peakTodayStars": 1522,
+      "firstSeen": "2026-12-20T13:53:35Z",
+      "lastSeen": "2026-12-27T14:55:44Z",
+      "scopes": [
+        "Python",
+        "全站"
+      ],
+      "category": "编程助手",
+      "latestStars": 13594
+    },
+    {
       "full": "HKUDS/Vibe-Trading",
       "name": "Vibe-Trading",
       "owner": "HKUDS",
@@ -104,23 +121,6 @@ window.TREND_STATS = {
       "latestStars": 52636
     },
     {
-      "full": "kalil0321/reverse-api-engineer",
-      "name": "reverse-api-engineer",
-      "owner": "kalil0321",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "appearances": 25,
-      "totalTodayStars": 21588,
-      "peakTodayStars": 1522,
-      "firstSeen": "2026-12-20T13:53:35Z",
-      "lastSeen": "2026-12-27T07:55:39Z",
-      "scopes": [
-        "Python",
-        "全站"
-      ],
-      "category": "编程助手",
-      "latestStars": 13321
-    },
-    {
       "full": "stablyai/orca",
       "name": "orca",
       "owner": "stablyai",
@@ -142,16 +142,34 @@ window.TREND_STATS = {
       "name": "ui-ux-pro-max-skill",
       "owner": "nextlevelbuilder",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "appearances": 21,
-      "totalTodayStars": 25984,
+      "appearances": 22,
+      "totalTodayStars": 27258,
       "peakTodayStars": 1963,
       "firstSeen": "2026-12-22T10:54:02Z",
-      "lastSeen": "2026-12-27T07:55:39Z",
+      "lastSeen": "2026-12-27T14:55:44Z",
       "scopes": [
+        "Python",
         "全站"
       ],
       "category": "编程助手",
-      "latestStars": 173362
+      "latestStars": 173630
+    },
+    {
+      "full": "alibaba/open-code-review",
+      "name": "open-code-review",
+      "owner": "alibaba",
+      "url": "https://github.com/alibaba/open-code-review",
+      "appearances": 22,
+      "totalTodayStars": 8301,
+      "peakTodayStars": 624,
+      "firstSeen": "2026-12-22T10:54:02Z",
+      "lastSeen": "2026-12-27T14:55:44Z",
+      "scopes": [
+        "Go",
+        "全站"
+      ],
+      "category": "模型与推理",
+      "latestStars": 62106
     },
     {
       "full": "openai/plugins",
@@ -169,23 +187,6 @@ window.TREND_STATS = {
       ],
       "category": "应用与产品",
       "latestStars": 12317
-    },
-    {
-      "full": "alibaba/open-code-review",
-      "name": "open-code-review",
-      "owner": "alibaba",
-      "url": "https://github.com/alibaba/open-code-review",
-      "appearances": 21,
-      "totalTodayStars": 7677,
-      "peakTodayStars": 469,
-      "firstSeen": "2026-12-22T10:54:02Z",
-      "lastSeen": "2026-12-27T07:55:39Z",
-      "scopes": [
-        "Go",
-        "全站"
-      ],
-      "category": "模型与推理",
-      "latestStars": 62021
     },
     {
       "full": "google/GNM",
@@ -518,6 +519,39 @@ window.TREND_STATS = {
       "latestStars": 126644
     },
     {
+      "full": "google-gemini/demolab",
+      "name": "demolab",
+      "owner": "google-gemini",
+      "url": "https://github.com/google-gemini/demolab",
+      "appearances": 14,
+      "totalTodayStars": 9731,
+      "peakTodayStars": 882,
+      "firstSeen": "2026-12-24T11:01:05Z",
+      "lastSeen": "2026-12-27T14:55:44Z",
+      "scopes": [
+        "全站"
+      ],
+      "category": "模型与推理",
+      "latestStars": 11097
+    },
+    {
+      "full": "pydantic/monty",
+      "name": "monty",
+      "owner": "pydantic",
+      "url": "https://github.com/pydantic/monty",
+      "appearances": 14,
+      "totalTodayStars": 3271,
+      "peakTodayStars": 341,
+      "firstSeen": "2026-12-24T11:01:05Z",
+      "lastSeen": "2026-12-27T14:55:44Z",
+      "scopes": [
+        "Rust",
+        "全站"
+      ],
+      "category": "应用与产品",
+      "latestStars": 10431
+    },
+    {
       "full": "ZSeven-W/op-studio",
       "name": "op-studio",
       "owner": "ZSeven-W",
@@ -532,6 +566,23 @@ window.TREND_STATS = {
       ],
       "category": "MCP 与工具协议",
       "latestStars": 8059
+    },
+    {
+      "full": "heygen-com/hyperframes",
+      "name": "hyperframes",
+      "owner": "heygen-com",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "appearances": 13,
+      "totalTodayStars": 24850,
+      "peakTodayStars": 3193,
+      "firstSeen": "2026-12-13T23:18:29Z",
+      "lastSeen": "2026-12-27T14:55:44Z",
+      "scopes": [
+        "TypeScript",
+        "全站"
+      ],
+      "category": "多模态生成",
+      "latestStars": 114791
     },
     {
       "full": "pingdotgg/t3code",
@@ -551,22 +602,6 @@ window.TREND_STATS = {
       "latestStars": 113571
     },
     {
-      "full": "google-gemini/demolab",
-      "name": "demolab",
-      "owner": "google-gemini",
-      "url": "https://github.com/google-gemini/demolab",
-      "appearances": 13,
-      "totalTodayStars": 9226,
-      "peakTodayStars": 882,
-      "firstSeen": "2026-12-24T11:01:05Z",
-      "lastSeen": "2026-12-27T07:55:39Z",
-      "scopes": [
-        "全站"
-      ],
-      "category": "模型与推理",
-      "latestStars": 10925
-    },
-    {
       "full": "0x4m4/hexstrike-ai",
       "name": "hexstrike-ai",
       "owner": "0x4m4",
@@ -582,23 +617,6 @@ window.TREND_STATS = {
       ],
       "category": "MCP 与工具协议",
       "latestStars": 16164
-    },
-    {
-      "full": "pydantic/monty",
-      "name": "monty",
-      "owner": "pydantic",
-      "url": "https://github.com/pydantic/monty",
-      "appearances": 13,
-      "totalTodayStars": 2994,
-      "peakTodayStars": 341,
-      "firstSeen": "2026-12-24T11:01:05Z",
-      "lastSeen": "2026-12-27T07:55:39Z",
-      "scopes": [
-        "Rust",
-        "全站"
-      ],
-      "category": "应用与产品",
-      "latestStars": 10409
     },
     {
       "full": "NVIDIA/physicsnemo",
@@ -648,22 +666,6 @@ window.TREND_STATS = {
       ],
       "category": "编程助手",
       "latestStars": 61900
-    },
-    {
-      "full": "jazzenchen/agent-hud-open",
-      "name": "agent-hud-open",
-      "owner": "jazzenchen",
-      "url": "https://github.com/jazzenchen/agent-hud-open",
-      "appearances": 13,
-      "totalTodayStars": 1501,
-      "peakTodayStars": 167,
-      "firstSeen": "2026-12-24T11:01:05Z",
-      "lastSeen": "2026-12-27T07:55:39Z",
-      "scopes": [
-        "Rust"
-      ],
-      "category": "编程助手",
-      "latestStars": 2064
     }
   ]
 }
