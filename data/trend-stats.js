@@ -1,7 +1,7 @@
 window.TREND_STATS = {
-  "generatedAt": "2027-01-02T02:18:43Z",
-  "rounds": 69,
-  "trackedProjects": 376,
+  "generatedAt": "2027-01-02T10:57:32Z",
+  "rounds": 70,
+  "trackedProjects": 390,
   "items": [
     {
       "full": "affaan-m/ECC",
@@ -38,6 +38,22 @@ window.TREND_STATS = {
       "latestStars": 61121
     },
     {
+      "full": "mattpocock/skills",
+      "name": "skills",
+      "owner": "mattpocock",
+      "url": "https://github.com/mattpocock/skills",
+      "appearances": 32,
+      "totalTodayStars": 40555,
+      "peakTodayStars": 1703,
+      "firstSeen": "2026-12-16T04:35:42Z",
+      "lastSeen": "2027-01-02T10:57:32Z",
+      "scopes": [
+        "全站"
+      ],
+      "category": "Agent 与工作流",
+      "latestStars": 365481
+    },
+    {
       "full": "ardia-browser/ardia",
       "name": "ardia",
       "owner": "ardia-browser",
@@ -52,22 +68,6 @@ window.TREND_STATS = {
       ],
       "category": "编程助手",
       "latestStars": 5838
-    },
-    {
-      "full": "mattpocock/skills",
-      "name": "skills",
-      "owner": "mattpocock",
-      "url": "https://github.com/mattpocock/skills",
-      "appearances": 31,
-      "totalTodayStars": 39504,
-      "peakTodayStars": 1703,
-      "firstSeen": "2026-12-16T04:35:42Z",
-      "lastSeen": "2027-01-02T02:18:43Z",
-      "scopes": [
-        "全站"
-      ],
-      "category": "Agent 与工作流",
-      "latestStars": 364915
     },
     {
       "full": "kalil0321/reverse-api-engineer",
@@ -205,6 +205,22 @@ window.TREND_STATS = {
       "latestStars": 52636
     },
     {
+      "full": "Tencent/WeKnora",
+      "name": "WeKnora",
+      "owner": "Tencent",
+      "url": "https://github.com/Tencent/WeKnora",
+      "appearances": 26,
+      "totalTodayStars": 2242,
+      "peakTodayStars": 278,
+      "firstSeen": "2026-12-18T14:30:04Z",
+      "lastSeen": "2027-01-02T10:57:32Z",
+      "scopes": [
+        "Go"
+      ],
+      "category": "应用与产品",
+      "latestStars": 40760
+    },
+    {
       "full": "nextlevelbuilder/ui-ux-pro-max-skill",
       "name": "ui-ux-pro-max-skill",
       "owner": "nextlevelbuilder",
@@ -239,22 +255,6 @@ window.TREND_STATS = {
       "latestStars": 62188
     },
     {
-      "full": "Tencent/WeKnora",
-      "name": "WeKnora",
-      "owner": "Tencent",
-      "url": "https://github.com/Tencent/WeKnora",
-      "appearances": 25,
-      "totalTodayStars": 1964,
-      "peakTodayStars": 278,
-      "firstSeen": "2026-12-18T14:30:04Z",
-      "lastSeen": "2027-01-02T02:18:43Z",
-      "scopes": [
-        "Go"
-      ],
-      "category": "应用与产品",
-      "latestStars": 40728
-    },
-    {
       "full": "opendatalab/MinerU",
       "name": "MinerU",
       "owner": "opendatalab",
@@ -270,6 +270,22 @@ window.TREND_STATS = {
       ],
       "category": "模型与推理",
       "latestStars": 91028
+    },
+    {
+      "full": "Bennettxai/FounderOS",
+      "name": "FounderOS",
+      "owner": "Bennettxai",
+      "url": "https://github.com/Bennettxai/FounderOS",
+      "appearances": 24,
+      "totalTodayStars": 3508,
+      "peakTodayStars": 217,
+      "firstSeen": "2026-12-21T11:18:46Z",
+      "lastSeen": "2027-01-02T10:57:32Z",
+      "scopes": [
+        "TypeScript"
+      ],
+      "category": "Agent 与工作流",
+      "latestStars": 3588
     },
     {
       "full": "stablyai/orca",
@@ -304,22 +320,6 @@ window.TREND_STATS = {
       ],
       "category": "MCP 与工具协议",
       "latestStars": 3352
-    },
-    {
-      "full": "Bennettxai/FounderOS",
-      "name": "FounderOS",
-      "owner": "Bennettxai",
-      "url": "https://github.com/Bennettxai/FounderOS",
-      "appearances": 23,
-      "totalTodayStars": 3311,
-      "peakTodayStars": 217,
-      "firstSeen": "2026-12-21T11:18:46Z",
-      "lastSeen": "2027-01-02T02:18:43Z",
-      "scopes": [
-        "TypeScript"
-      ],
-      "category": "Agent 与工作流",
-      "latestStars": 3537
     },
     {
       "full": "addyosmani/agent-skills",
@@ -555,6 +555,22 @@ window.TREND_STATS = {
       "latestStars": 28481
     },
     {
+      "full": "cheaper-inference/OmniRoute",
+      "name": "OmniRoute",
+      "owner": "cheaper-inference",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "appearances": 18,
+      "totalTodayStars": 5931,
+      "peakTodayStars": 481,
+      "firstSeen": "2026-12-25T11:12:36Z",
+      "lastSeen": "2027-01-02T10:57:32Z",
+      "scopes": [
+        "TypeScript"
+      ],
+      "category": "编程助手",
+      "latestStars": 99019
+    },
+    {
       "full": "agegr/pi-web",
       "name": "pi-web",
       "owner": "agegr",
@@ -653,22 +669,6 @@ window.TREND_STATS = {
       ],
       "category": "模型与推理",
       "latestStars": 7465
-    },
-    {
-      "full": "cheaper-inference/OmniRoute",
-      "name": "OmniRoute",
-      "owner": "cheaper-inference",
-      "url": "https://github.com/cheaper-inference/OmniRoute",
-      "appearances": 17,
-      "totalTodayStars": 5450,
-      "peakTodayStars": 372,
-      "firstSeen": "2026-12-25T11:12:36Z",
-      "lastSeen": "2026-12-31T08:43:23Z",
-      "scopes": [
-        "TypeScript"
-      ],
-      "category": "编程助手",
-      "latestStars": 98187
     }
   ]
 }
